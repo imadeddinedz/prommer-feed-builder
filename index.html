@@ -3,87 +3,297 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>prommer.net - RSS 2.0 Feed & llms.txt Drift Check</title>
+  <title>prommer.net - Feed, Cache & Schema Audit</title>
+  <meta name="description" content="Zero-dependency RSS 2.0 + Atom 1.0 feed generator, Cloudflare cache audit, JSON-LD @graph consolidator, and llms.txt drift check for prommer.net." />
   <style>
-    :root { --bg:#0d1016; --card:#161b25; --line:#273041; --txt:#e8edf6; --mut:#97a3b8; --acc:#7aa2ff; --warn:#f59e0b; --ok:#22c55e; }
+    :root {
+      --bg:#f7f6f2; --paper:#ffffff; --ink:#15181c; --mut:#5c6470; --line:#e3e0d8;
+      --acc:#1d4ed8; --acc-soft:#eef2ff; --warn:#b45309; --warn-soft:#fef3c7;
+      --bad:#b91c1c; --bad-soft:#fee2e2; --ok:#15803d; --ok-soft:#dcfce7;
+      --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+    }
     * { box-sizing:border-box; }
-    body { margin:0; font:14px/1.55 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); padding:20px; }
-    .wrap { max-width:920px; margin:0 auto; }
-    h1 { font-size:21px; margin:0 0 6px; }
-    h2 { font-size:15px; margin:0 0 10px; color:var(--txt); }
-    .sub { color:var(--mut); margin:0 0 18px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-bottom:14px; }
-    .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
-    .stat .k { color:var(--mut); font-size:12px; }
-    .stat .v { font-size:22px; font-weight:700; margin-top:2px; }
-    .warn { color:var(--warn); }
-    .ok { color:var(--ok); }
-    .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin-bottom:14px; }
-    pre { background:#090c11; border:1px solid var(--line); border-radius:8px; padding:10px; overflow:auto; max-height:260px; font:12px/1.45 ui-monospace,monospace; margin:0; }
-    button { background:var(--acc); color:#0b0e14; border:0; border-radius:7px; padding:7px 12px; font-weight:600; cursor:pointer; font-size:12px; }
-    .row { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px; flex-wrap:wrap; }
-    ul { margin:0; padding-left:18px; }
-    li { margin:4px 0; }
-    a { color:var(--acc); text-decoration:none; }
-    a:hover { text-decoration:underline; }
+    body { margin:0; font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+    .wrap { max-width:1040px; margin:0 auto; padding:28px 20px 60px; }
+    header { border-bottom:1px solid var(--line); padding-bottom:18px; margin-bottom:20px; }
+    .eyebrow { font:600 11px/1 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--mut); margin-bottom:8px; }
+    h1 { font-size:28px; line-height:1.18; letter-spacing:-.02em; margin:0 0 8px; }
+    .lead { color:var(--mut); max-width:740px; margin:0; }
+    .lead a { color:var(--acc); text-decoration:none; }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(185px,1fr)); gap:12px; margin-bottom:20px; }
+    .stat { background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+    .stat .k { font-size:12px; color:var(--mut); margin-bottom:4px; }
+    .stat .v { font-size:24px; font-weight:700; letter-spacing:-.02em; }
+    .stat .s { font-size:12px; color:var(--mut); margin-top:3px; }
+    .c-bad { color:var(--bad); } .c-warn { color:var(--warn); } .c-ok { color:var(--ok); }
+    nav.tabs { display:flex; gap:6px; flex-wrap:wrap; border-bottom:1px solid var(--line); margin-bottom:18px; }
+    nav.tabs button { background:transparent; border:0; border-bottom:2px solid transparent; padding:10px 14px; font:600 14px/1 inherit; color:var(--mut); cursor:pointer; }
+    nav.tabs button.active { color:var(--ink); border-bottom-color:var(--ink); }
+    section.panel { display:none; }
+    section.panel.active { display:block; }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:18px; margin-bottom:16px; }
+    .toolbar { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:14px; }
+    input[type=search] { flex:1; min-width:220px; padding:8px 12px; border:1px solid var(--line); border-radius:8px; font:inherit; background:#fff; }
+    .chips { display:flex; gap:6px; flex-wrap:wrap; }
+    .chip { background:#fff; border:1px solid var(--line); border-radius:999px; padding:5px 11px; font-size:12px; font-weight:600; color:var(--mut); cursor:pointer; }
+    .chip.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+    .article { border-top:1px solid var(--line); padding:14px 0; }
+    .article:first-child { border-top:0; padding-top:4px; }
+    .article h3 { margin:0 0 4px; font-size:16px; line-height:1.3; }
+    .article h3 a { color:var(--ink); text-decoration:none; }
+    .article h3 a:hover { color:var(--acc); text-decoration:underline; }
+    .article p { margin:0 0 6px; color:var(--mut); font-size:14px; }
+    .meta { display:flex; gap:10px; flex-wrap:wrap; font:12px/1.3 var(--mono); color:var(--mut); }
+    .badge { display:inline-block; padding:2px 7px; border-radius:5px; font:600 11px/1.3 var(--mono); }
+    .b-bad { background:var(--bad-soft); color:var(--bad); }
+    .b-warn { background:var(--warn-soft); color:var(--warn); }
+    .b-ok { background:var(--ok-soft); color:var(--ok); }
+    .b-acc { background:var(--acc-soft); color:var(--acc); }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); vertical-align:middle; }
+    th { font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--mut); }
+    .bar-bg { background:#eceae2; height:7px; border-radius:999px; width:110px; overflow:hidden; display:inline-block; vertical-align:middle; margin-right:6px; }
+    .bar-fill { height:100%; background:var(--bad); border-radius:999px; }
+    .bar-fill.mid { background:var(--warn); }
+    .bar-fill.fast { background:var(--ok); }
+    pre { background:#111418; color:#e6edf5; padding:14px; border-radius:8px; overflow:auto; max-height:360px; font:12px/1.5 var(--mono); margin:0; }
+    .row { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
+    .btn { background:var(--ink); color:#fff; border:0; border-radius:7px; padding:7px 12px; font:600 12px/1 inherit; cursor:pointer; }
+    .btn.sec { background:#fff; color:var(--ink); border:1px solid var(--line); }
+    .drift { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin-bottom:14px; }
+    .drift-box { border:1px solid var(--line); border-radius:8px; padding:12px 14px; background:#faf9f6; }
+    footer { margin-top:26px; font-size:12px; color:var(--mut); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    footer a { color:var(--acc); text-decoration:none; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>prommer.net RSS 2.0 Feed &amp; Drift Check</h1>
-    <p class="sub">Generated from live <code>https://prommer.net/sitemap-0.xml</code> and checked against <code>/llms.txt</code> (2026-12-29). No fake data, no external dependencies.</p>
+    <header>
+      <div class="eyebrow">Live Technical Audit &amp; Drop-in Artifact &middot; 2026-12-29</div>
+      <h1>prommer.net: Feeds, Edge Caching, Schema &amp; llms.txt</h1>
+      <p class="lead">Built from live responses across <code>prommer.net</code> (homepage + all 20 <code>/en/tech/</code> URLs). Zero fabricated entries, stdlib-only Python generator, unit tests, and GitHub Actions CI. <a href="https://github.com/imadeddinedz/prommer-feed-builder" target="_blank" rel="noopener">Source on GitHub &rarr;</a></p>
+    </header>
 
-    <div class="grid" id="stats"></div>
+    <div class="stats" id="stats"></div>
 
-    <div class="card">
-      <div class="row">
-        <h2>Drop-in &lt;head&gt; tag</h2>
-        <button id="copyTag">Copy tag</button>
+    <nav class="tabs" role="tablist">
+      <button class="active" data-tab="feed">Live Reader (17)</button>
+      <button data-tab="perf">Cache &amp; Latency Audit (21)</button>
+      <button data-tab="xml">RSS 2.0 &amp; Atom 1.0</button>
+      <button data-tab="schema">JSON-LD @graph Fix</button>
+      <button data-tab="llms">llms.txt Drift Fix</button>
+    </nav>
+
+    <section id="tab-feed" class="panel active">
+      <div class="card">
+        <div class="toolbar">
+          <input id="q" type="search" placeholder="Search real titles or descriptions (e.g. agents, fraud, compute)..." />
+          <div class="chips" id="chips"></div>
+        </div>
+        <div id="feedList">Loading audit.json...</div>
       </div>
-      <pre id="headTag">&lt;link rel="alternate" type="application/rss+xml" title="Thomas Prommer - Tech &amp; AI" href="https://prommer.net/rss.xml" /&gt;</pre>
-    </div>
+    </section>
 
-    <div class="card">
-      <div class="row">
-        <h2>Tech &amp; AI Articles Found in sitemap-0.xml</h2>
-        <a href="./feed.xml" target="_blank" rel="noopener">Open raw feed.xml &rarr;</a>
+    <section id="tab-perf" class="panel">
+      <div class="card">
+        <div class="row">
+          <div>
+            <strong>Why every page returned <code>cf-cache-status: DYNAMIC</code></strong>
+            <div style="font-size:13px;color:var(--mut)">Origin sends <code>Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=604800</code>, yet Cloudflare bypasses HTML edge caching by default without a Cache Rule.</div>
+          </div>
+          <button class="btn" id="copyRule">Copy Cache Rule</button>
+        </div>
+        <pre id="cfRule">Cloudflare Cache Rule (prommer.net):
+  If:   http.request.uri.path starts_with "/en/" OR "/" (and not starts_with "/book-onboarding/")
+  Then: Cache eligibility = Eligible for cache
+        Edge TTL          = Respect origin Cache-Control headers (s-maxage=604800)</pre>
       </div>
-      <ul id="articles"><li>Loading audit.json...</li></ul>
-    </div>
+      <div class="card" style="overflow-x:auto">
+        <table>
+          <thead><tr><th>Page</th><th>TTFB (ms)</th><th>Size</th><th>CF Cache</th><th>JSON-LD</th><th>Words</th></tr></thead>
+          <tbody id="perfBody"></tbody>
+        </table>
+      </div>
+    </section>
 
-    <div class="card">
-      <div class="row">
-        <h2>Generated RSS 2.0 XML</h2>
-        <button id="copyXml">Copy feed.xml</button>
+    <section id="tab-xml" class="panel">
+      <div class="card">
+        <div class="row">
+          <strong>Drop-in <code>&lt;head&gt;</code> autodiscovery tags</strong>
+          <button class="btn" id="copyHead">Copy tags</button>
+        </div>
+        <pre id="headTags">&lt;link rel="alternate" type="application/rss+xml" title="Thomas Prommer - Tech &amp; AI" href="https://prommer.net/rss.xml" /&gt;
+&lt;link rel="alternate" type="application/atom+xml" title="Thomas Prommer - Tech &amp; AI" href="https://prommer.net/atom.xml" /&gt;</pre>
       </div>
-      <pre id="xmlBox">Loading feed.xml...</pre>
-    </div>
+      <div class="card">
+        <div class="row">
+          <strong><code>feed.xml</code> (RSS 2.0)</strong>
+          <div><a class="btn sec" href="./feed.xml" target="_blank" rel="noopener">Raw XML</a> <button class="btn" id="copyRss">Copy RSS</button></div>
+        </div>
+        <pre id="rssPre">Loading...</pre>
+      </div>
+      <div class="card">
+        <div class="row">
+          <strong><code>atom.xml</code> (Atom 1.0)</strong>
+          <div><a class="btn sec" href="./atom.xml" target="_blank" rel="noopener">Raw XML</a> <button class="btn" id="copyAtom">Copy Atom</button></div>
+        </div>
+        <pre id="atomPre">Loading...</pre>
+      </div>
+    </section>
+
+    <section id="tab-schema" class="panel">
+      <div class="card">
+        <div class="row">
+          <div>
+            <strong>14 script blocks &rarr; 1 unified <code>@graph</code></strong>
+            <div style="font-size:13px;color:var(--mut)" id="schemaNote">Loading...</div>
+          </div>
+          <button class="btn" id="copySchema">Copy schema-graph.json</button>
+        </div>
+        <pre id="schemaPre">Loading...</pre>
+      </div>
+    </section>
+
+    <section id="tab-llms" class="panel">
+      <div class="card">
+        <div class="drift" id="driftBoxes"></div>
+        <div id="linkChecksBox" style="margin-bottom:14px"></div>
+        <div class="row">
+          <strong>Proposed fact-checked <code>llms.txt</code></strong>
+          <button class="btn" id="copyLlms">Copy llms-proposed.txt</button>
+        </div>
+        <pre id="llmsPre">Loading...</pre>
+      </div>
+    </section>
+
+    <footer>
+      <span>Built by Imad Eddine Kouadri &middot; <a href="https://github.com/imadeddinedz/prommer-feed-builder">github.com/imadeddinedz/prommer-feed-builder</a></span>
+      <span>Snapshot UTC: <span id="snapTs">-</span></span>
+    </footer>
   </div>
-  <script>
-    async function load() {
-      const [auditRes, xmlRes] = await Promise.all([fetch("./audit.json"), fetch("./feed.xml")]);
-      const audit = await auditRes.json();
-      const xml = await xmlRes.text();
 
+  <script>
+    const esc = s => String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    const copyBtn = (id, getText) => {
+      const btn = document.getElementById(id);
+      const orig = btn.textContent;
+      btn.onclick = async () => {
+        await navigator.clipboard.writeText(getText());
+        btn.textContent = "Copied";
+        setTimeout(() => btn.textContent = orig, 1400);
+      };
+    };
+
+    document.querySelectorAll("nav.tabs button").forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll("nav.tabs button").forEach(x => x.classList.remove("active"));
+        document.querySelectorAll("section.panel").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        document.getElementById("tab-" + b.dataset.tab).classList.add("active");
+      };
+    });
+
+    async function init() {
+      const [audit, rss, atom, schema, llms] = await Promise.all([
+        fetch("./audit.json").then(r => r.json()),
+        fetch("./feed.xml").then(r => r.text()),
+        fetch("./atom.xml").then(r => r.text()),
+        fetch("./schema-graph.json").then(r => r.text()),
+        fetch("./llms-proposed.txt").then(r => r.text()),
+      ]);
+
+      document.getElementById("snapTs").textContent = audit.generated_at_utc.slice(0, 19).replace("T", " ");
+      const dupeCount = audit.home.duplicate_entity_ids[0]?.occurrences || 0;
       const stats = [
-        { k: "Total sitemap-0.xml URLs", v: audit.total_sitemap_urls, c: "" },
-        { k: "Tech articles (sitemap vs llms.txt)", v: `${audit.indexed_tech_articles} vs ~${audit.llms_txt_claims.claimed_tech_pages}`, c: "warn" },
-        { k: "Training URLs (sitemap vs llms.txt)", v: `${audit.indexed_training_urls} vs ~${audit.llms_txt_claims.claimed_training_pages}`, c: "warn" },
-        { k: "Live /rss.xml, /feed.xml, /atom.xml", v: "HTTP 404", c: "warn" }
+        { k: "CF Edge Cache (HTML)", v: `${audit.cache_summary.cf_dynamic_count}/${audit.cache_summary.pages_checked} DYNAMIC`, cls: "c-bad", s: `Median TTFB ${audit.cache_summary.median_article_ms} ms` },
+        { k: "Slowest /en/tech/ Page", v: `${(audit.cache_summary.slowest_article_ms/1000).toFixed(2)}s`, cls: "c-bad", s: audit.cache_summary.slowest_article_url.replace("https://prommer.net", "") },
+        { k: "Duplicate Person @id", v: `${dupeCount}x`, cls: "c-warn", s: `${audit.home.json_ld_blocks_before} blocks \u2192 ${audit.home.json_ld_nodes_after} @graph nodes` },
+        { k: "llms.txt vs Sitemap", v: `~${audit.llms_txt_claims.claimed_tech_pages} vs ${audit.en_tech_indexed}`, cls: "c-warn", s: "Training: ~" + audit.llms_txt_claims.claimed_training_pages + " vs " + audit.en_training_indexed },
+        { k: "Live RSS / Atom Feeds", v: "0 (404)", cls: "c-ok", s: `${audit.feed_entries_count} real items generated` },
       ];
       document.getElementById("stats").innerHTML = stats.map(s =>
-        `<div class="stat"><div class="k">${s.k}</div><div class="v ${s.c}">${s.v}</div></div>`
+        `<div class="stat"><div class="k">${esc(s.k)}</div><div class="v ${s.cls}">${esc(s.v)}</div><div class="s">${esc(s.s)}</div></div>`
       ).join("");
 
-      document.getElementById("articles").innerHTML = audit.tech_articles.map(a =>
-        `<li><a href="${a.url}" target="_blank" rel="noopener">${a.title}</a></li>`
+      // Feed reader with live search + topic filter
+      let activeTopic = "All";
+      const topics = ["All", ...new Set(audit.entries.map(e => e.topic))];
+      const renderFeed = () => {
+        const q = document.getElementById("q").value.trim().toLowerCase();
+        const rows = audit.entries.filter(e =>
+          (activeTopic === "All" || e.topic === activeTopic) &&
+          (!q || (e.title + " " + e.description + " " + e.topic).toLowerCase().includes(q))
+        );
+        document.getElementById("feedList").innerHTML = rows.length ? rows.map(e => `
+          <div class="article">
+            <h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>
+            <p>${esc(e.description)}</p>
+            <div class="meta">
+              <span class="badge b-acc">${esc(e.topic)}</span>
+              <span>${esc((e.date_published || "").slice(0, 10))}</span>
+              <span>${e.word_count.toLocaleString()} words</span>
+              <span>${e.ms} ms TTFB</span>
+            </div>
+          </div>`).join("") : `<p style="color:var(--mut)">No matching articles.</p>`;
+      };
+      document.getElementById("chips").innerHTML = topics.map(t =>
+        `<button class="chip${t==="All"?" active":""}" data-topic="${esc(t)}">${esc(t)}</button>`
       ).join("");
+      document.querySelectorAll("#chips .chip").forEach(ch => ch.onclick = () => {
+        activeTopic = ch.dataset.topic;
+        document.querySelectorAll("#chips .chip").forEach(x => x.classList.remove("active"));
+        ch.classList.add("active");
+        renderFeed();
+      });
+      document.getElementById("q").addEventListener("input", renderFeed);
+      renderFeed();
 
-      document.getElementById("xmlBox").textContent = xml;
-      document.getElementById("copyXml").onclick = () => navigator.clipboard.writeText(xml);
-      document.getElementById("copyTag").onclick = () => navigator.clipboard.writeText(document.getElementById("headTag").textContent);
+      // Perf table
+      const maxMs = Math.max(audit.home.ms, ...audit.all_articles_by_latency.map(a => a.ms));
+      const allPerf = [{ url: "https://prommer.net/", title: "Homepage", ms: audit.home.ms, bytes: audit.home.bytes, cf_cache: audit.home.cf_cache_status, json_ld_blocks: audit.home.json_ld_blocks_before, word_count: "-" }, ...audit.all_articles_by_latency];
+      allPerf.sort((a, b) => b.ms - a.ms);
+      document.getElementById("perfBody").innerHTML = allPerf.map(a => {
+        const pct = Math.max(4, Math.round(100 * a.ms / maxMs));
+        const cls = a.ms >= 2500 ? "" : a.ms >= 1400 ? "mid" : "fast";
+        const path = a.url.replace("https://prommer.net", "");
+        return `<tr>
+          <td><a href="${esc(a.url)}" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:none;font-weight:600">${esc(path)}</a><div style="font-size:12px;color:var(--mut)">${esc(a.title)}</div></td>
+          <td style="white-space:nowrap"><span class="bar-bg"><span class="bar-fill ${cls}" style="width:${pct}%"></span></span><span style="font-family:var(--mono)">${a.ms}</span></td>
+          <td style="font-family:var(--mono)">${Math.round(a.bytes/1024)} KB</td>
+          <td><span class="badge ${a.cf_cache==="DYNAMIC"?"b-bad":"b-ok"}">${esc(a.cf_cache || "?")}</span></td>
+          <td style="font-family:var(--mono)">${a.json_ld_blocks}</td>
+          <td style="font-family:var(--mono)">${esc(a.word_count)}</td>
+        </tr>`;
+      }).join("");
+
+      // XML, Schema, llms
+      document.getElementById("rssPre").textContent = rss;
+      document.getElementById("atomPre").textContent = atom;
+      document.getElementById("schemaPre").textContent = schema;
+      document.getElementById("schemaNote").textContent =
+        `Merged ${audit.home.json_ld_blocks_before} separate <script type="application/ld+json"> blocks into ${audit.home.json_ld_nodes_after} @graph nodes, collapsing ${dupeCount} duplicate definitions of #thomas-prommer.`;
+      document.getElementById("llmsPre").textContent = llms;
+      document.getElementById("driftBoxes").innerHTML = `
+        <div class="drift-box"><div class="badge b-warn">Tech section (/en/tech/)</div><div style="font-size:20px;font-weight:700;margin-top:6px">~${audit.llms_txt_claims.claimed_tech_pages} claimed &rarr; ${audit.en_tech_indexed} live</div><div style="font-size:12px;color:var(--mut)">${audit.feed_entries_count} dated essays/press + ${audit.service_pages_excluded_from_feed} service pages</div></div>
+        <div class="drift-box"><div class="badge b-warn">Training section (/en/training/)</div><div style="font-size:20px;font-weight:700;margin-top:6px">~${audit.llms_txt_claims.claimed_training_pages} claimed &rarr; ${audit.en_training_indexed} live</div><div style="font-size:12px;color:var(--mut)">Total sitemap-0.xml across all locales: ${audit.sitemap_total} URLs</div></div>`;
+
+      const badLinks = (audit.link_checks || []).filter(l => l.status >= 400);
+      if (audit.link_checks && audit.link_checks.length) {
+        document.getElementById("linkChecksBox").innerHTML = `
+          <div style="font-size:13px;font-weight:600;margin-bottom:6px">Live HTTP checks on URLs linked in <code>/llms.txt</code> &amp; standard feed paths (${badLinks.length} broken):</div>
+          <div style="overflow-x:auto"><table><thead><tr><th>Status</th><th>URL</th></tr></thead><tbody>
+          ${audit.link_checks.map(l => `<tr><td><span class="badge ${l.status >= 400 ? "b-bad" : "b-ok"}">HTTP ${esc(l.status)}</span></td><td><code>${esc(l.url)}</code></td></tr>`).join("")}
+          </tbody></table></div>`;
+      }
+
+      copyBtn("copyRule", () => document.getElementById("cfRule").textContent);
+      copyBtn("copyHead", () => document.getElementById("headTags").textContent);
+      copyBtn("copyRss", () => rss);
+      copyBtn("copyAtom", () => atom);
+      copyBtn("copySchema", () => schema);
+      copyBtn("copyLlms", () => llms);
     }
-    load();
+    init();
   </script>
 </body>
 </html>

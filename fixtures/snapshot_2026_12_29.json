@@ -1,0 +1,2802 @@
+{
+  "captured_at_utc": "2026-12-29T00:49:33+00:00",
+  "home": {
+    "status": 200,
+    "ms": 1669,
+    "bytes": 432675,
+    "cf_cache_status": "DYNAMIC",
+    "cache_control": "public, max-age=86400, s-maxage=604800, stale-while-revalidate=604800",
+    "json_ld_count": 14,
+    "json_ld_raw": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://prommer.net/#thomas-prommer",
+        "name": "Thomas Prommer",
+        "alternateName": [
+          "Tom Prommer"
+        ],
+        "url": "https://prommer.net/en/about-thomas-prommer/",
+        "jobTitle": [
+          "Group Chief Executive Officer",
+          "Chief Technology and AI Officer",
+          "Enterprise AI Strategist",
+          "Technology, AI, and Data Advisor",
+          "Multisport and hybrid athlete"
+        ],
+        "worksFor": [
+          {
+            "@type": "Organization",
+            "@id": "https://wetheflywheel.com/#organization",
+            "name": "We The Flywheel",
+            "url": "https://wetheflywheel.com"
+          }
+        ],
+        "subjectOf": [
+          {
+            "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+            "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+          }
+        ],
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://prommer.net/img/thomas-prommer-technology-executive-hero.jpg",
+          "width": 1600,
+          "height": 1564
+        },
+        "birthDate": "1980-04-22",
+        "description": "Thomas Prommer is an enterprise AI strategist, Group CEO and Chief Technology and AI Officer (CTAIO) of We The Flywheel, and a hybrid athlete, with more than 20 years of experience leading engineering and technology strategy. He advises boards and executive teams, with ongoing advisory relationships following in-house executive roles. He was Global SVP Engineering at adidas from 2020 to 2022 and has served as President, Technology at Huge and Chief Information Officer at sweetgreen. Since 2021, he has advised primarily Fortune 500 companies and other global enterprises and taken interim technology leadership assignments. He founded CTAIO, a community for next-generation technology and AI leaders, and The AI Strategy Guide on enterprise AI strategy for executives. On prommer.net he writes the Compounding CEO series on the systems he uses to run companies, health and training. He is also a marathon runner training for his first full-distance triathlon, Challenge Roth 2027, trains for HYROX, and founded the Hybrid Athlete Guide. He treats companies and training plans as systems and tests ideas against real outcomes.",
+        "disambiguatingDescription": "Thomas Prommer is the enterprise AI strategist and Group CEO and CTAIO of We The Flywheel. He is not either of the attorneys with the same name at Kirkland & Ellis and Milbank, and not Austrian M&A consultant Mag. Thomas Prommer of Prommer Business Consulting in Vienna.",
+        "knowsAbout": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Digital Transformation",
+          "Platform Engineering",
+          "Cloud Computing",
+          "Data Science",
+          "Enterprise Architecture",
+          "Technology Leadership"
+        ],
+        "workLocation": {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Los Angeles",
+            "addressRegion": "CA",
+            "addressCountry": "US"
+          }
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/thomasprommer",
+          "https://github.com/thomas-prommer",
+          "https://x.com/thomas_prommer",
+          "https://www.facebook.com/thomasprommer",
+          "https://www.youtube.com/@thomasprommer",
+          "https://www.instagram.com/tomprommer/",
+          "https://medium.com/@thomas.prommer",
+          "https://wetheflywheel.com",
+          "https://flywheelmotion.com",
+          "https://flywheelmotion.com/en/about-tom/",
+          "https://ctaio.dev",
+          "https://findmynextrace.com",
+          "https://www.interact.kit.edu/91_182.php",
+          "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+          "https://bsky.app/profile/thomasprommer.bsky.social",
+          "https://www.linkedin.com/showcase/prommer-net/",
+          "https://www.threads.net/@tomprommer",
+          "https://www.tiktok.com/@tomprommer",
+          "https://www.crunchbase.com/person/thomas-prommer",
+          "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+          "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+          "https://theorg.com/org/ctaio/person/thomas-prommer",
+          "https://hybridathlete.guide",
+          "https://hybridtraining.guide",
+          "https://www.imdb.com/name/nm18983953/",
+          "https://aistrategy.guide",
+          "https://wetheflywheel.com/en/about-thomas-prommer/",
+          "https://www.wikidata.org/wiki/Q142116728",
+          "https://openlibrary.org/authors/OL16682021A",
+          "https://www.amazon.com/stores/author/B0HR7HRV8R",
+          "https://thomasprommer.com/en/about-thomas-prommer/",
+          "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Thomas Prommer - CTO & Technology Consulting",
+        "description": "CTO/CIO services, AI strategy consulting, technology due diligence, and digital transformation advisory.",
+        "url": "https://prommer.net",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://prommer.net/img/tpr-logo.svg",
+          "width": 512,
+          "height": 512
+        },
+        "image": "https://prommer.net/img/thomas-prommer-cto-hybrid-athlete-og.jpg",
+        "founder": {
+          "@type": "Person",
+          "@id": "https://prommer.net/#thomas-prommer",
+          "name": "Thomas Prommer",
+          "url": "https://prommer.net/en/about-thomas-prommer/",
+          "jobTitle": [
+            "Group Chief Executive Officer",
+            "Chief Technology and AI Officer",
+            "Enterprise AI Strategist",
+            "Technology, AI, and Data Advisor",
+            "Multisport and hybrid athlete"
+          ],
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "@id": "https://wetheflywheel.com/#organization",
+              "name": "We The Flywheel",
+              "url": "https://wetheflywheel.com"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/thomasprommer",
+            "https://github.com/thomas-prommer",
+            "https://x.com/thomas_prommer",
+            "https://www.facebook.com/thomasprommer",
+            "https://www.youtube.com/@thomasprommer",
+            "https://www.instagram.com/tomprommer/",
+            "https://medium.com/@thomas.prommer",
+            "https://wetheflywheel.com",
+            "https://flywheelmotion.com",
+            "https://flywheelmotion.com/en/about-tom/",
+            "https://ctaio.dev",
+            "https://findmynextrace.com",
+            "https://www.interact.kit.edu/91_182.php",
+            "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+            "https://bsky.app/profile/thomasprommer.bsky.social",
+            "https://www.linkedin.com/showcase/prommer-net/",
+            "https://www.threads.net/@tomprommer",
+            "https://www.tiktok.com/@tomprommer",
+            "https://www.crunchbase.com/person/thomas-prommer",
+            "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+            "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+            "https://theorg.com/org/ctaio/person/thomas-prommer",
+            "https://hybridathlete.guide",
+            "https://hybridtraining.guide",
+            "https://www.imdb.com/name/nm18983953/",
+            "https://aistrategy.guide",
+            "https://wetheflywheel.com/en/about-thomas-prommer/",
+            "https://www.wikidata.org/wiki/Q142116728",
+            "https://openlibrary.org/authors/OL16682021A",
+            "https://www.amazon.com/stores/author/B0HR7HRV8R",
+            "https://thomasprommer.com/en/about-thomas-prommer/",
+            "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+          ],
+          "subjectOf": [
+            {
+              "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+              "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+            }
+          ]
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Los Angeles",
+          "addressRegion": "CA",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          "United States",
+          "Global"
+        ],
+        "serviceType": [
+          "CTO Services",
+          "AI Strategy Consulting",
+          "Technology Due Diligence"
+        ],
+        "priceRange": "$$$"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Thomas Prommer",
+        "alternateName": "Thomas Prommer - Technology Executive & Hybrid Athlete",
+        "url": "https://prommer.net",
+        "description": "Technology Executive, CTO/CIO, AI Strategy Consultant. Hybrid Athlete competing in Marathon, Ironman, and HYROX.",
+        "publisher": {
+          "@type": "Person",
+          "@id": "https://prommer.net/#thomas-prommer",
+          "name": "Thomas Prommer",
+          "url": "https://prommer.net/en/about-thomas-prommer/",
+          "jobTitle": [
+            "Group Chief Executive Officer",
+            "Chief Technology and AI Officer",
+            "Enterprise AI Strategist",
+            "Technology, AI, and Data Advisor",
+            "Multisport and hybrid athlete"
+          ],
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "@id": "https://wetheflywheel.com/#organization",
+              "name": "We The Flywheel",
+              "url": "https://wetheflywheel.com"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/thomasprommer",
+            "https://github.com/thomas-prommer",
+            "https://x.com/thomas_prommer",
+            "https://www.facebook.com/thomasprommer",
+            "https://www.youtube.com/@thomasprommer",
+            "https://www.instagram.com/tomprommer/",
+            "https://medium.com/@thomas.prommer",
+            "https://wetheflywheel.com",
+            "https://flywheelmotion.com",
+            "https://flywheelmotion.com/en/about-tom/",
+            "https://ctaio.dev",
+            "https://findmynextrace.com",
+            "https://www.interact.kit.edu/91_182.php",
+            "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+            "https://bsky.app/profile/thomasprommer.bsky.social",
+            "https://www.linkedin.com/showcase/prommer-net/",
+            "https://www.threads.net/@tomprommer",
+            "https://www.tiktok.com/@tomprommer",
+            "https://www.crunchbase.com/person/thomas-prommer",
+            "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+            "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+            "https://theorg.com/org/ctaio/person/thomas-prommer",
+            "https://hybridathlete.guide",
+            "https://hybridtraining.guide",
+            "https://www.imdb.com/name/nm18983953/",
+            "https://aistrategy.guide",
+            "https://wetheflywheel.com/en/about-thomas-prommer/",
+            "https://www.wikidata.org/wiki/Q142116728",
+            "https://openlibrary.org/authors/OL16682021A",
+            "https://www.amazon.com/stores/author/B0HR7HRV8R",
+            "https://thomasprommer.com/en/about-thomas-prommer/",
+            "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+          ],
+          "subjectOf": [
+            {
+              "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+              "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Thomas Prommer | Technology Executive & Hybrid Athlete",
+        "description": "Technology Executive, CTO/CIO, AI Strategy Consultant. Hybrid Athlete competing in Marathon, Ironman, and HYROX.",
+        "url": "https://prommer.net",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://prommer.net"
+        },
+        "about": {
+          "@type": "Person",
+          "@id": "https://prommer.net/#thomas-prommer",
+          "name": "Thomas Prommer",
+          "alternateName": [
+            "Tom Prommer"
+          ],
+          "url": "https://prommer.net/en/about-thomas-prommer/",
+          "jobTitle": [
+            "Group Chief Executive Officer",
+            "Chief Technology and AI Officer",
+            "Enterprise AI Strategist",
+            "Technology, AI, and Data Advisor",
+            "Multisport and hybrid athlete"
+          ],
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "@id": "https://wetheflywheel.com/#organization",
+              "name": "We The Flywheel",
+              "url": "https://wetheflywheel.com"
+            }
+          ],
+          "subjectOf": [
+            {
+              "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+              "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/thomasprommer",
+            "https://github.com/thomas-prommer",
+            "https://x.com/thomas_prommer",
+            "https://www.facebook.com/thomasprommer",
+            "https://www.youtube.com/@thomasprommer",
+            "https://www.instagram.com/tomprommer/",
+            "https://medium.com/@thomas.prommer",
+            "https://wetheflywheel.com",
+            "https://flywheelmotion.com",
+            "https://flywheelmotion.com/en/about-tom/",
+            "https://ctaio.dev",
+            "https://findmynextrace.com",
+            "https://www.interact.kit.edu/91_182.php",
+            "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+            "https://bsky.app/profile/thomasprommer.bsky.social",
+            "https://www.linkedin.com/showcase/prommer-net/",
+            "https://www.threads.net/@tomprommer",
+            "https://www.tiktok.com/@tomprommer",
+            "https://www.crunchbase.com/person/thomas-prommer",
+            "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+            "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+            "https://theorg.com/org/ctaio/person/thomas-prommer",
+            "https://hybridathlete.guide",
+            "https://hybridtraining.guide",
+            "https://www.imdb.com/name/nm18983953/",
+            "https://aistrategy.guide",
+            "https://wetheflywheel.com/en/about-thomas-prommer/",
+            "https://www.wikidata.org/wiki/Q142116728",
+            "https://openlibrary.org/authors/OL16682021A",
+            "https://www.amazon.com/stores/author/B0HR7HRV8R",
+            "https://thomasprommer.com/en/about-thomas-prommer/",
+            "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+          ]
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://prommer.net/img/thomas-prommer-cto-hybrid-athlete-og.jpg",
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://prommer.net/#thomas-prommer",
+        "name": "Thomas Prommer",
+        "alternateName": [
+          "Tom Prommer"
+        ],
+        "url": "https://prommer.net/en/about-thomas-prommer/",
+        "jobTitle": [
+          "Group Chief Executive Officer",
+          "Chief Technology and AI Officer",
+          "Enterprise AI Strategist",
+          "Technology, AI, and Data Advisor",
+          "Multisport and hybrid athlete"
+        ],
+        "worksFor": [
+          {
+            "@type": "Organization",
+            "name": "Thomas Prommer Consulting"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://wetheflywheel.com/#organization",
+            "name": "We The Flywheel",
+            "url": "https://wetheflywheel.com"
+          }
+        ],
+        "subjectOf": [
+          {
+            "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+            "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+          }
+        ],
+        "givenName": "Thomas",
+        "familyName": "Prommer",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://prommer.net/img/thomas-prommer-technology-executive-hero.jpg",
+          "width": 1600,
+          "height": 1564
+        },
+        "birthDate": "1980-04-22",
+        "description": "Thomas Prommer is an enterprise AI strategist, Group CEO and Chief Technology and AI Officer (CTAIO) of We The Flywheel, and a hybrid athlete, with more than 20 years of experience leading engineering and technology strategy. He advises boards and executive teams, with ongoing advisory relationships following in-house executive roles. He was Global SVP Engineering at adidas from 2020 to 2022 and has served as President, Technology at Huge and Chief Information Officer at sweetgreen. Since 2021, he has advised primarily Fortune 500 companies and other global enterprises and taken interim technology leadership assignments. He founded CTAIO, a community for next-generation technology and AI leaders, and The AI Strategy Guide on enterprise AI strategy for executives. On prommer.net he writes the Compounding CEO series on the systems he uses to run companies, health and training. He is also a marathon runner training for his first full-distance triathlon, Challenge Roth 2027, trains for HYROX, and founded the Hybrid Athlete Guide. He treats companies and training plans as systems and tests ideas against real outcomes.",
+        "disambiguatingDescription": "Thomas Prommer is the enterprise AI strategist and Group CEO and CTAIO of We The Flywheel. He is not either of the attorneys with the same name at Kirkland & Ellis and Milbank, and not Austrian M&A consultant Mag. Thomas Prommer of Prommer Business Consulting in Vienna.",
+        "knowsAbout": [
+          "Artificial Intelligence",
+          "AI Strategy",
+          "Technology Leadership",
+          "Platform Engineering",
+          "Tech Due Diligence",
+          "Digital Transformation",
+          "Marathon Running",
+          "Ironman Triathlon",
+          "HYROX"
+        ],
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Karlsruhe Institute of Technology"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Carnegie Mellon University"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "MIT Sloan"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/thomasprommer",
+          "https://github.com/thomas-prommer",
+          "https://x.com/thomas_prommer",
+          "https://www.facebook.com/thomasprommer",
+          "https://www.youtube.com/@thomasprommer",
+          "https://www.instagram.com/tomprommer/",
+          "https://medium.com/@thomas.prommer",
+          "https://wetheflywheel.com",
+          "https://flywheelmotion.com",
+          "https://flywheelmotion.com/en/about-tom/",
+          "https://ctaio.dev",
+          "https://findmynextrace.com",
+          "https://www.interact.kit.edu/91_182.php",
+          "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+          "https://bsky.app/profile/thomasprommer.bsky.social",
+          "https://www.linkedin.com/showcase/prommer-net/",
+          "https://www.threads.net/@tomprommer",
+          "https://www.tiktok.com/@tomprommer",
+          "https://www.crunchbase.com/person/thomas-prommer",
+          "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+          "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+          "https://theorg.com/org/ctaio/person/thomas-prommer",
+          "https://hybridathlete.guide",
+          "https://hybridtraining.guide",
+          "https://www.imdb.com/name/nm18983953/",
+          "https://aistrategy.guide",
+          "https://wetheflywheel.com/en/about-thomas-prommer/",
+          "https://www.wikidata.org/wiki/Q142116728",
+          "https://openlibrary.org/authors/OL16682021A",
+          "https://www.amazon.com/stores/author/B0HR7HRV8R",
+          "https://thomasprommer.com/en/about-thomas-prommer/",
+          "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Los Angeles",
+          "addressRegion": "CA",
+          "addressCountry": "US"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "PodcastSeries",
+        "@id": "https://ctaio.dev/en/podcast/#podcast",
+        "name": "CTAIO Labs Podcast",
+        "description": "Hands-on AI experiments, tested and explained. Each episode explores one piece of the AI stack.",
+        "url": "https://ctaio.dev/en/podcast/",
+        "author": {
+          "@type": "Person",
+          "@id": "https://prommer.net/#thomas-prommer",
+          "name": "Thomas Prommer",
+          "url": "https://prommer.net/en/about-thomas-prommer/",
+          "jobTitle": [
+            "Group Chief Executive Officer",
+            "Chief Technology and AI Officer",
+            "Enterprise AI Strategist",
+            "Technology, AI, and Data Advisor",
+            "Multisport and hybrid athlete"
+          ],
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "@id": "https://wetheflywheel.com/#organization",
+              "name": "We The Flywheel",
+              "url": "https://wetheflywheel.com"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/thomasprommer",
+            "https://github.com/thomas-prommer",
+            "https://x.com/thomas_prommer",
+            "https://www.facebook.com/thomasprommer",
+            "https://www.youtube.com/@thomasprommer",
+            "https://www.instagram.com/tomprommer/",
+            "https://medium.com/@thomas.prommer",
+            "https://wetheflywheel.com",
+            "https://flywheelmotion.com",
+            "https://flywheelmotion.com/en/about-tom/",
+            "https://ctaio.dev",
+            "https://findmynextrace.com",
+            "https://www.interact.kit.edu/91_182.php",
+            "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+            "https://bsky.app/profile/thomasprommer.bsky.social",
+            "https://www.linkedin.com/showcase/prommer-net/",
+            "https://www.threads.net/@tomprommer",
+            "https://www.tiktok.com/@tomprommer",
+            "https://www.crunchbase.com/person/thomas-prommer",
+            "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+            "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+            "https://theorg.com/org/ctaio/person/thomas-prommer",
+            "https://hybridathlete.guide",
+            "https://hybridtraining.guide",
+            "https://www.imdb.com/name/nm18983953/",
+            "https://aistrategy.guide",
+            "https://wetheflywheel.com/en/about-thomas-prommer/",
+            "https://www.wikidata.org/wiki/Q142116728",
+            "https://openlibrary.org/authors/OL16682021A",
+            "https://www.amazon.com/stores/author/B0HR7HRV8R",
+            "https://thomasprommer.com/en/about-thomas-prommer/",
+            "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+          ],
+          "subjectOf": [
+            {
+              "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+              "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+            }
+          ]
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CTAIO",
+          "url": "https://ctaio.dev"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Thomas Prommer — Building Technology. Chasing Finish Lines.",
+        "description": "A 72-second introduction to Thomas Prommer — Technology Executive, Fractional CTO/CIO, AI Strategy Consultant, and Hybrid Athlete based in Los Angeles. Learn how he combines 20+ years of engineering leadership with AI strategy and endurance sport across Marathon, Ironman, and HYROX.",
+        "thumbnailUrl": [
+          "https://prommer.net/videos/homepage-intro/landscape/poster.jpg",
+          "https://prommer.net/videos/homepage-intro/portrait/poster-v3.jpg"
+        ],
+        "uploadDate": "2026-02-24T00:00:00+07:00",
+        "duration": "PT1M12S",
+        "contentUrl": "https://prommer.net/videos/homepage-intro/landscape/website-intro-landscape-web.mp4",
+        "inLanguage": "en",
+        "width": 1920,
+        "height": 1080,
+        "isFamilyFriendly": true,
+        "author": {
+          "@type": "Person",
+          "@id": "https://prommer.net/#thomas-prommer",
+          "name": "Thomas Prommer",
+          "alternateName": [
+            "Tom Prommer"
+          ],
+          "url": "https://prommer.net/en/about-thomas-prommer/",
+          "jobTitle": [
+            "Group Chief Executive Officer",
+            "Chief Technology and AI Officer",
+            "Enterprise AI Strategist",
+            "Technology, AI, and Data Advisor",
+            "Multisport and hybrid athlete"
+          ],
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "@id": "https://wetheflywheel.com/#organization",
+              "name": "We The Flywheel",
+              "url": "https://wetheflywheel.com"
+            }
+          ],
+          "subjectOf": [
+            {
+              "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+              "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/thomasprommer",
+            "https://github.com/thomas-prommer",
+            "https://x.com/thomas_prommer",
+            "https://www.facebook.com/thomasprommer",
+            "https://www.youtube.com/@thomasprommer",
+            "https://www.instagram.com/tomprommer/",
+            "https://medium.com/@thomas.prommer",
+            "https://wetheflywheel.com",
+            "https://flywheelmotion.com",
+            "https://flywheelmotion.com/en/about-tom/",
+            "https://ctaio.dev",
+            "https://findmynextrace.com",
+            "https://www.interact.kit.edu/91_182.php",
+            "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+            "https://bsky.app/profile/thomasprommer.bsky.social",
+            "https://www.linkedin.com/showcase/prommer-net/",
+            "https://www.threads.net/@tomprommer",
+            "https://www.tiktok.com/@tomprommer",
+            "https://www.crunchbase.com/person/thomas-prommer",
+            "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+            "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+            "https://theorg.com/org/ctaio/person/thomas-prommer",
+            "https://hybridathlete.guide",
+            "https://hybridtraining.guide",
+            "https://www.imdb.com/name/nm18983953/",
+            "https://aistrategy.guide",
+            "https://wetheflywheel.com/en/about-thomas-prommer/",
+            "https://www.wikidata.org/wiki/Q142116728",
+            "https://openlibrary.org/authors/OL16682021A",
+            "https://www.amazon.com/stores/author/B0HR7HRV8R",
+            "https://thomasprommer.com/en/about-thomas-prommer/",
+            "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+          ]
+        },
+        "publisher": {
+          "@type": "Person",
+          "@id": "https://prommer.net/#thomas-prommer",
+          "name": "Thomas Prommer",
+          "alternateName": [
+            "Tom Prommer"
+          ],
+          "url": "https://prommer.net/en/about-thomas-prommer/",
+          "jobTitle": [
+            "Group Chief Executive Officer",
+            "Chief Technology and AI Officer",
+            "Enterprise AI Strategist",
+            "Technology, AI, and Data Advisor",
+            "Multisport and hybrid athlete"
+          ],
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "@id": "https://wetheflywheel.com/#organization",
+              "name": "We The Flywheel",
+              "url": "https://wetheflywheel.com"
+            }
+          ],
+          "subjectOf": [
+            {
+              "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+              "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/thomasprommer/",
+            "https://github.com/thomas-prommer",
+            "https://www.linkedin.com/in/thomasprommer",
+            "https://x.com/thomas_prommer",
+            "https://www.facebook.com/thomasprommer",
+            "https://www.youtube.com/@thomasprommer",
+            "https://www.instagram.com/tomprommer/",
+            "https://medium.com/@thomas.prommer",
+            "https://wetheflywheel.com",
+            "https://flywheelmotion.com",
+            "https://flywheelmotion.com/en/about-tom/",
+            "https://ctaio.dev",
+            "https://findmynextrace.com",
+            "https://www.interact.kit.edu/91_182.php",
+            "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+            "https://bsky.app/profile/thomasprommer.bsky.social",
+            "https://www.linkedin.com/showcase/prommer-net/",
+            "https://www.threads.net/@tomprommer",
+            "https://www.tiktok.com/@tomprommer",
+            "https://www.crunchbase.com/person/thomas-prommer",
+            "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+            "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+            "https://theorg.com/org/ctaio/person/thomas-prommer",
+            "https://hybridathlete.guide",
+            "https://hybridtraining.guide",
+            "https://www.imdb.com/name/nm18983953/",
+            "https://aistrategy.guide",
+            "https://wetheflywheel.com/en/about-thomas-prommer/",
+            "https://www.wikidata.org/wiki/Q142116728",
+            "https://openlibrary.org/authors/OL16682021A",
+            "https://www.amazon.com/stores/author/B0HR7HRV8R",
+            "https://thomasprommer.com/en/about-thomas-prommer/",
+            "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+          ]
+        },
+        "hasPart": [
+          {
+            "@type": "Clip",
+            "name": "Technology Executive Introduction",
+            "startOffset": 0,
+            "endOffset": 35,
+            "url": "https://prommer.net/#intro-video"
+          },
+          {
+            "@type": "Clip",
+            "name": "Hybrid Athlete & Endurance Sport",
+            "startOffset": 35,
+            "endOffset": 72,
+            "url": "https://prommer.net/#intro-video"
+          }
+        ],
+        "keywords": "technology executive, fractional CTO, fractional CIO, AI strategy consultant, hybrid athlete, Los Angeles",
+        "copyrightYear": 2026,
+        "copyrightHolder": {
+          "@type": "Person",
+          "@id": "https://prommer.net/#thomas-prommer",
+          "name": "Thomas Prommer",
+          "alternateName": [
+            "Tom Prommer"
+          ],
+          "url": "https://prommer.net/en/about-thomas-prommer/",
+          "jobTitle": [
+            "Group Chief Executive Officer",
+            "Chief Technology and AI Officer",
+            "Enterprise AI Strategist",
+            "Technology, AI, and Data Advisor",
+            "Multisport and hybrid athlete"
+          ],
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "@id": "https://wetheflywheel.com/#organization",
+              "name": "We The Flywheel",
+              "url": "https://wetheflywheel.com"
+            }
+          ],
+          "subjectOf": [
+            {
+              "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+              "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/thomasprommer",
+            "https://github.com/thomas-prommer",
+            "https://x.com/thomas_prommer",
+            "https://www.facebook.com/thomasprommer",
+            "https://www.youtube.com/@thomasprommer",
+            "https://www.instagram.com/tomprommer/",
+            "https://medium.com/@thomas.prommer",
+            "https://wetheflywheel.com",
+            "https://flywheelmotion.com",
+            "https://flywheelmotion.com/en/about-tom/",
+            "https://ctaio.dev",
+            "https://findmynextrace.com",
+            "https://www.interact.kit.edu/91_182.php",
+            "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+            "https://bsky.app/profile/thomasprommer.bsky.social",
+            "https://www.linkedin.com/showcase/prommer-net/",
+            "https://www.threads.net/@tomprommer",
+            "https://www.tiktok.com/@tomprommer",
+            "https://www.crunchbase.com/person/thomas-prommer",
+            "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+            "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+            "https://theorg.com/org/ctaio/person/thomas-prommer",
+            "https://hybridathlete.guide",
+            "https://hybridtraining.guide",
+            "https://www.imdb.com/name/nm18983953/",
+            "https://aistrategy.guide",
+            "https://wetheflywheel.com/en/about-thomas-prommer/",
+            "https://www.wikidata.org/wiki/Q142116728",
+            "https://openlibrary.org/authors/OL16682021A",
+            "https://www.amazon.com/stores/author/B0HR7HRV8R",
+            "https://thomasprommer.com/en/about-thomas-prommer/",
+            "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Shorts",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/3iHcQWvX6Fo",
+              "name": "How to Run Faster: Go Polarized",
+              "description": "You run most of your miles too hard to recover and too easy to improve.\n\n💬 Comment FASTER and I'll send you the HYROX training guides.\n\nWhat share of your weekly miles are honestly easy?\n\nhttps://prommer.net/en/training/hyrox/?utm_source=youtube&utm_medium=social&utm_campaign=ru",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/3iHcQWvX6Fo/oardefault.jpg",
+                "https://i.ytimg.com/vi/3iHcQWvX6Fo/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-11-29T14:00:14+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/3iHcQWvX6Fo",
+              "embedUrl": "https://www.youtube.com/embed/3iHcQWvX6Fo",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              },
+              "duration": "PT21S"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/gfPryHmC9mI",
+              "name": "What Is HYROX? The Whole Format, Explained Fast",
+              "description": "You keep googling a race you can't spell yet. That means you're early.\n\n💬 Comment ROXSTART and I'll send you the beginner's start-here guide.\n\nWhat did you call HYROX before you learned how to say it?\n\nhttps://prommer.net/en/training/hyrox/what-is-hyrox/?utm_source=youtube&utm_m",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/gfPryHmC9mI/oardefault.jpg",
+                "https://i.ytimg.com/vi/gfPryHmC9mI/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-11-27T14:00:12+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/gfPryHmC9mI",
+              "embedUrl": "https://www.youtube.com/embed/gfPryHmC9mI",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/O_s31I339kY",
+              "name": "The HYROX Station Order (and Why It's Not the Point)",
+              "description": "You know the eight stations. Nobody told you the order, and that's what wrecks a first race.\n\n💬 Comment ROXMAP and I'll send you the station-order cheat sheet.\n\nWhich kilometre of running hurt most in your first HYROX?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/O_s31I339kY/oardefault.jpg",
+                "https://i.ytimg.com/vi/O_s31I339kY/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-11-25T14:00:21+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/O_s31I339kY",
+              "embedUrl": "https://www.youtube.com/embed/O_s31I339kY",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/KSztkOS13gQ",
+              "name": "HYROX Wall Balls: Break Them Before They Break You",
+              "description": "Nobody fails the wall balls because they are weak. They fail because they went unbroken.\n\n💬 Comment ROXWALL and I'll send you the station-by-station guide.\n\nHow do you break up your wall balls?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=youtube&utm_medium=social",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/KSztkOS13gQ/oardefault.jpg",
+                "https://i.ytimg.com/vi/KSztkOS13gQ/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-11-12T18:00:14+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/KSztkOS13gQ",
+              "embedUrl": "https://www.youtube.com/embed/KSztkOS13gQ",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/Ez-NTqbPTBA",
+              "name": "HYROX Sandbag Lunges: Short Steps Only",
+              "description": "Sandbag lunges are station seven, and they are where your legs stop answering.\n\n💬 Comment ROXLUNGE and I'll send you the station-by-station guide.\n\nHow short are your steps?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=youtube&utm_medium=social&utm_campaign=hyrox-",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/Ez-NTqbPTBA/oardefault.jpg",
+                "https://i.ytimg.com/vi/Ez-NTqbPTBA/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-11-10T18:00:06+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/Ez-NTqbPTBA",
+              "embedUrl": "https://www.youtube.com/embed/Ez-NTqbPTBA",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/h9WED_Xl5xY",
+              "name": "HYROX Farmers Carry: Do Not Put Them Down",
+              "description": "The farmers carry is not a strength station. It is a grip station.\n\n💬 Comment ROXCARRY and I'll send you the station-by-station guide.\n\nHow many times did you put them down?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=youtube&utm_medium=social&utm_campaign=hyrox-",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/h9WED_Xl5xY/oardefault.jpg",
+                "https://i.ytimg.com/vi/h9WED_Xl5xY/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-11-09T18:00:07+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/h9WED_Xl5xY",
+              "embedUrl": "https://www.youtube.com/embed/h9WED_Xl5xY",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/gbzWD-Pl9XU",
+              "name": "HYROX Row: Why a PB Costs You the Race",
+              "description": "Rowing a personal best in HYROX is the most expensive mistake on the floor.\n\n💬 Comment ROW and I'll send you the station-by-station guide.\n\nDid you row it easy, or did you chase a split you regretted?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=youtube&utm_medium",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/gbzWD-Pl9XU/oardefault.jpg",
+                "https://i.ytimg.com/vi/gbzWD-Pl9XU/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-11-04T18:00:21+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/gbzWD-Pl9XU",
+              "embedUrl": "https://www.youtube.com/embed/gbzWD-Pl9XU",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/iw4kK3EeUQ8",
+              "name": "HYROX Burpee Broad Jumps: Short Jumps Win",
+              "description": "Burpee broad jumps spike your heart rate higher than anything else in HYROX.\n\n💬 Comment BURPEE and I'll send you the station-by-station guide.\n\nWhat did your heart rate hit on the burpee broad jumps?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=youtube&utm_medium=",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/iw4kK3EeUQ8/oardefault.jpg",
+                "https://i.ytimg.com/vi/iw4kK3EeUQ8/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-11-02T15:00:17+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/iw4kK3EeUQ8",
+              "embedUrl": "https://www.youtube.com/embed/iw4kK3EeUQ8",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/3r7G6U-gH_o",
+              "name": "HYROX Sled Pull: Stop Using Your Arms",
+              "description": "Most people pull the sled with their arms, and that is why their grip is gone by the farmers carry.\n\n💬 Comment PULL and I'll send you the station-by-station guide.\n\nHow much was left in your grip by the farmers carry?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=y",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/3r7G6U-gH_o/oardefault.jpg",
+                "https://i.ytimg.com/vi/3r7G6U-gH_o/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-10-31T18:00:37+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/3r7G6U-gH_o",
+              "embedUrl": "https://www.youtube.com/embed/3r7G6U-gH_o",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/jcljDIYB2ns",
+              "name": "HYROX Running: The 8x1km Nobody Trains For",
+              "description": "HYROX is eight kilometres of running with eight workouts in the way, and almost nobody trains that.\n\n💬 Comment RUN and I'll send you the station-by-station guide.\n\nWhich of the eight runs was the one that broke you?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=you",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/jcljDIYB2ns/oardefault.jpg",
+                "https://i.ytimg.com/vi/jcljDIYB2ns/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-10-30T18:00:17+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/jcljDIYB2ns",
+              "embedUrl": "https://www.youtube.com/embed/jcljDIYB2ns",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/f6LPvItm3ME",
+              "name": "HYROX Sled Push: Never Let It Stop",
+              "description": "The sled does not get heavier. You get slower, and then you stop.\n\n💬 Comment PUSH and I'll send you the station-by-station guide.\n\nDid you ever have to restart the sled from a standstill?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=youtube&utm_medium=social&utm_c",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/f6LPvItm3ME/oardefault.jpg",
+                "https://i.ytimg.com/vi/f6LPvItm3ME/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-10-29T18:00:20+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/f6LPvItm3ME",
+              "embedUrl": "https://www.youtube.com/embed/f6LPvItm3ME",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "VideoObject",
+              "@id": "https://www.youtube.com/shorts/tzk7Jf5UG-c",
+              "name": "HYROX SkiErg: Don't Blow Up on Station One",
+              "description": "Station one is where most first HYROX races are already lost.\n\n💬 Comment SKI and I'll send you the station-by-station guide.\n\nWhat pace did you open the SkiErg at, and did you regret it?\n\nhttps://prommer.net/en/training/hyrox/stations/?utm_source=youtube&utm_medium=social&utm_ca",
+              "thumbnailUrl": [
+                "https://i.ytimg.com/vi/tzk7Jf5UG-c/oardefault.jpg",
+                "https://i.ytimg.com/vi/tzk7Jf5UG-c/hqdefault.jpg"
+              ],
+              "uploadDate": "2026-10-27T13:44:42+00:00",
+              "contentUrl": "https://www.youtube.com/shorts/tzk7Jf5UG-c",
+              "embedUrl": "https://www.youtube.com/embed/tzk7Jf5UG-c",
+              "inLanguage": "en",
+              "isFamilyFriendly": true,
+              "publisher": {
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "name": "Thomas Prommer",
+                "alternateName": [
+                  "Tom Prommer"
+                ],
+                "url": "https://prommer.net/en/about-thomas-prommer/",
+                "jobTitle": [
+                  "Group Chief Executive Officer",
+                  "Chief Technology and AI Officer",
+                  "Enterprise AI Strategist",
+                  "Technology, AI, and Data Advisor",
+                  "Multisport and hybrid athlete"
+                ],
+                "worksFor": [
+                  {
+                    "@type": "Organization",
+                    "@id": "https://wetheflywheel.com/#organization",
+                    "name": "We The Flywheel",
+                    "url": "https://wetheflywheel.com"
+                  }
+                ],
+                "sameAs": [
+                  "https://www.linkedin.com/in/thomasprommer",
+                  "https://github.com/thomas-prommer",
+                  "https://x.com/thomas_prommer",
+                  "https://www.facebook.com/thomasprommer",
+                  "https://www.youtube.com/@thomasprommer",
+                  "https://www.instagram.com/tomprommer/",
+                  "https://medium.com/@thomas.prommer",
+                  "https://wetheflywheel.com",
+                  "https://flywheelmotion.com",
+                  "https://flywheelmotion.com/en/about-tom/",
+                  "https://ctaio.dev",
+                  "https://findmynextrace.com",
+                  "https://www.interact.kit.edu/91_182.php",
+                  "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+                  "https://bsky.app/profile/thomasprommer.bsky.social",
+                  "https://www.linkedin.com/showcase/prommer-net/",
+                  "https://www.threads.net/@tomprommer",
+                  "https://www.tiktok.com/@tomprommer",
+                  "https://www.crunchbase.com/person/thomas-prommer",
+                  "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+                  "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+                  "https://theorg.com/org/ctaio/person/thomas-prommer",
+                  "https://hybridathlete.guide",
+                  "https://hybridtraining.guide",
+                  "https://www.imdb.com/name/nm18983953/",
+                  "https://aistrategy.guide",
+                  "https://wetheflywheel.com/en/about-thomas-prommer/",
+                  "https://www.wikidata.org/wiki/Q142116728",
+                  "https://openlibrary.org/authors/OL16682021A",
+                  "https://www.amazon.com/stores/author/B0HR7HRV8R",
+                  "https://thomasprommer.com/en/about-thomas-prommer/",
+                  "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+                ],
+                "subjectOf": [
+                  {
+                    "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+                    "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Awards & Recognition — Thomas Prommer",
+        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "about": {
+          "@id": "https://prommer.net/#thomas-prommer"
+        },
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "HotTopics Global CIO 2026 (2026)",
+            "item": {
+              "@type": "Thing",
+              "name": "HotTopics Global CIO 2026 — 2026 Winner",
+              "url": "https://prommer.net/en/tech/press/global-cio-100/",
+              "sameAs": "https://hottopics.ht/awards/global-cio-100-awards",
+              "description": "Awarded by HotTopics."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fast Company World Changing Ideas (2026)",
+            "item": {
+              "@type": "Thing",
+              "name": "Fast Company World Changing Ideas — 2026 Honoree",
+              "url": "https://prommer.net/en/tech/press/",
+              "sameAs": "https://apnews.com/press-release/getnews/press-release-a479a48c322cf51378553529c4b19e09",
+              "description": "Awarded by Fast Company to Flywheel Motion, which Thomas Prommer co-founded."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Webby Award (2026)",
+            "item": {
+              "@type": "Thing",
+              "name": "Webby Award — 2026 Winner",
+              "url": "https://prommer.net/en/tech/profile/",
+              "sameAs": "https://www.webbyawards.com/",
+              "description": "Awarded by The Webby Awards."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://prommer.net/#thomas-prommer",
+        "name": "Thomas Prommer",
+        "alternateName": [
+          "Tom Prommer"
+        ],
+        "givenName": "Thomas",
+        "familyName": "Prommer",
+        "birthDate": "1980-04-22",
+        "url": "https://prommer.net/en/about-thomas-prommer/",
+        "image": [
+          {
+            "@type": "ImageObject",
+            "url": "https://prommer.net/img/thomas-prommer-headshot-centered-1200.jpg",
+            "caption": "Thomas Prommer"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://prommer.net/img/thomas-prommer-portrait-charcoal.jpg",
+            "caption": "Thomas Prommer"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://prommer.net/img/heroes/thomas-prommer-headshot-charcoal.jpg",
+            "caption": "Thomas Prommer"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://prommer.net/img/thomas-prommer-press-headshot-2026.jpg",
+            "caption": "Thomas Prommer"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://prommer.net/img/thomas-prommer-cio100-portrait.jpg",
+            "caption": "Thomas Prommer"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://prommer.net/img/thomas-prommer-hybrid-athlete.jpg",
+            "caption": "Thomas Prommer"
+          }
+        ],
+        "jobTitle": [
+          "Group Chief Executive Officer",
+          "Chief Technology and AI Officer",
+          "Enterprise AI Strategist",
+          "Technology, AI, and Data Advisor",
+          "Multisport and hybrid athlete"
+        ],
+        "gender": "http://schema.org/Male",
+        "worksFor": [
+          {
+            "@type": "Organization",
+            "@id": "https://wetheflywheel.com/#organization",
+            "name": "We The Flywheel",
+            "url": "https://wetheflywheel.com"
+          }
+        ],
+        "subjectOf": [
+          {
+            "@id": "https://wetheflywheel.com/en/about-thomas-prommer/#profile",
+            "url": "https://wetheflywheel.com/en/about-thomas-prommer/"
+          }
+        ],
+        "affiliation": {
+          "@type": "OrganizationRole",
+          "roleName": [
+            "Lead athlete",
+            "Editor"
+          ],
+          "affiliation": {
+            "@type": "Organization",
+            "@id": "https://hybridathlete.guide/#organization",
+            "name": "hybridathlete.guide",
+            "url": "https://hybridathlete.guide/en/about-hybridathlete-guide/"
+          }
+        },
+        "disambiguatingDescription": "Thomas Prommer is the enterprise AI strategist and Group CEO and CTAIO of We The Flywheel. He is not either of the attorneys with the same name at Kirkland & Ellis and Milbank, and not Austrian M&A consultant Mag. Thomas Prommer of Prommer Business Consulting in Vienna.",
+        "description": "Thomas Prommer is an enterprise AI strategist, Group CEO and Chief Technology and AI Officer (CTAIO) of We The Flywheel, and a hybrid athlete, with more than 20 years of experience leading engineering and technology strategy. He advises boards and executive teams, with ongoing advisory relationships following in-house executive roles. He was Global SVP Engineering at adidas from 2020 to 2022 and has served as President, Technology at Huge and Chief Information Officer at sweetgreen. Since 2021, he has advised primarily Fortune 500 companies and other global enterprises and taken interim technology leadership assignments. He founded CTAIO, a community for next-generation technology and AI leaders, and The AI Strategy Guide on enterprise AI strategy for executives. On prommer.net he writes the Compounding CEO series on the systems he uses to run companies, health and training. He is also a marathon runner training for his first full-distance triathlon, Challenge Roth 2027, trains for HYROX, and founded the Hybrid Athlete Guide. He treats companies and training plans as systems and tests ideas against real outcomes.",
+        "nationality": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "Germany"
+          }
+        ],
+        "knowsLanguage": [
+          {
+            "@type": "Language",
+            "name": "English"
+          },
+          {
+            "@type": "Language",
+            "name": "German"
+          },
+          {
+            "@type": "Language",
+            "name": "Spanish"
+          },
+          {
+            "@type": "Language",
+            "name": "French"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/thomasprommer",
+          "https://github.com/thomas-prommer",
+          "https://x.com/thomas_prommer",
+          "https://www.facebook.com/thomasprommer",
+          "https://www.youtube.com/@thomasprommer",
+          "https://www.instagram.com/tomprommer/",
+          "https://medium.com/@thomas.prommer",
+          "https://wetheflywheel.com",
+          "https://flywheelmotion.com",
+          "https://flywheelmotion.com/en/about-tom/",
+          "https://ctaio.dev",
+          "https://findmynextrace.com",
+          "https://www.interact.kit.edu/91_182.php",
+          "https://www.researchgate.net/publication/221478221_Rapid_simulation-driven_reinforcement_learning_of_multimodal_dialog_strategies_in_human-robot_interaction",
+          "https://bsky.app/profile/thomasprommer.bsky.social",
+          "https://www.linkedin.com/showcase/prommer-net/",
+          "https://www.threads.net/@tomprommer",
+          "https://www.tiktok.com/@tomprommer",
+          "https://www.crunchbase.com/person/thomas-prommer",
+          "https://theorg.com/org/we-the-flywheel/person/thomas-prommer",
+          "https://theorg.com/org/flywheel-motion/person/thomas-prommer",
+          "https://theorg.com/org/ctaio/person/thomas-prommer",
+          "https://hybridathlete.guide",
+          "https://hybridtraining.guide",
+          "https://www.imdb.com/name/nm18983953/",
+          "https://aistrategy.guide",
+          "https://wetheflywheel.com/en/about-thomas-prommer/",
+          "https://www.wikidata.org/wiki/Q142116728",
+          "https://openlibrary.org/authors/OL16682021A",
+          "https://www.amazon.com/stores/author/B0HR7HRV8R",
+          "https://thomasprommer.com/en/about-thomas-prommer/",
+          "https://www.linkedin.com/company/thomas-prommer-enterprise-ai-strategy/"
+        ],
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Karlsruhe Institute of Technology",
+            "sameAs": "https://www.kit.edu"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Carnegie Mellon University",
+            "sameAs": "https://www.cmu.edu"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Massachusetts Amherst",
+            "sameAs": "https://www.umass.edu"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Massachusetts Institute of Technology",
+            "sameAs": "https://www.mit.edu/"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "MIT Sloan School of Management",
+            "sameAs": "https://mitsloan.mit.edu"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Harvard Extension School",
+            "sameAs": "https://extension.harvard.edu"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Wharton School",
+            "sameAs": "https://www.wharton.upenn.edu"
+          }
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "M.Sc. Computer Science, Artificial Intelligence & Web-based Systems",
+            "recognizedBy": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Karlsruhe Institute of Technology"
+              }
+            ],
+            "dateCreated": "2006"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "name": "B.Sc. Computer Science",
+            "recognizedBy": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Karlsruhe Institute of Technology"
+              }
+            ]
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "MIT Sloan Executive Certificate in Strategy and Innovation",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "MIT Sloan School of Management"
+              }
+            ],
+            "dateCreated": "2015"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "Harvard Data Science Certification",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Harvard Extension School"
+              }
+            ],
+            "dateCreated": "2018"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "Business Analytics Certification: From Data to Insights",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Wharton School"
+              }
+            ],
+            "dateCreated": "2019"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "IDEO U Storytelling for Influence",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "IDEO U"
+              }
+            ],
+            "dateCreated": "2016"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "The Science of Well-Being",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Yale University"
+              }
+            ],
+            "dateCreated": "2019"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certification",
+            "name": "Certified Scrum Master",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Scrum Alliance"
+              }
+            ]
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "Product Owner Training",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Scrum Alliance"
+              }
+            ]
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certification",
+            "name": "Certified Sun Java Programmer",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Oracle"
+              }
+            ]
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "Acquia Drupal Partner Training",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Acquia"
+              }
+            ]
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "Sitecore Partner Training",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Sitecore"
+              }
+            ]
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "SAP Hybris Partner Training",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "SAP"
+              }
+            ]
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "certificate",
+            "name": "Autonomy IDOL Essentials Training",
+            "recognizedBy": [
+              {
+                "@type": "Organization",
+                "name": "Hewlett Packard Enterprise"
+              }
+            ]
+          }
+        ],
+        "hasOccupation": [
+          {
+            "@type": "Occupation",
+            "name": "Chief Technology Officer",
+            "occupationalCategory": "15-1252.00",
+            "skills": "AI Strategy, Platform Engineering, Digital Transformation, Team Scaling, E-commerce Architecture"
+          },
+          {
+            "@type": "Occupation",
+            "name": "Chief Technology & AI Officer (CTAIO)",
+            "skills": "AI Implementation, LLM Integration, Agentic Systems, Technology Strategy"
+          }
+        ],
+        "knowsAbout": [
+          "CTO",
+          "Chief Technology Officer",
+          "Chief Information Officer",
+          "AI Strategy",
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Large Language Models",
+          "Platform Engineering",
+          "Digital Transformation",
+          "E-commerce Architecture",
+          "Technology Leadership",
+          "Engineering Management",
+          "Team Scaling",
+          "Cloud Architecture",
+          "Agentic AI",
+          "LLM Integration",
+          "Tech Due Diligence",
+          "M&A Technology Assessment",
+          "Retail Technology",
+          "Fashion Technology",
+          "Restaurant Technology"
+        ],
+        "award": [
+          "CTO Craft 100 2026",
+          "The Best Enterprise AI Strategy Leader 2026 (The Enterprise World)",
+          "HotTopics Global CIO 100 2026",
+          "Webby Award Winner"
+        ],
+        "memberOf": [
+          {
+            "@type": "Organization",
+            "name": "Tegus Expert Network"
+          },
+          {
+            "@type": "Organization",
+            "name": "GLG Expert Network"
+          },
+          {
+            "@type": "Organization",
+            "name": "Office Hours Expert Network"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Thomas Prommer - Career History",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "Senior Technology Advisor",
+              "startDate": "2019",
+              "endDate": "2020-11",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://www.baincapital.com",
+                "name": "Bain Capital",
+                "url": "https://www.baincapital.com"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "Group Chief Executive Officer & Chief Technology and AI Officer (CTAIO)",
+              "startDate": "2021",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://wetheflywheel.com/#organization",
+                "name": "We The Flywheel",
+                "url": "https://wetheflywheel.com/"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "Co-Founder; Technology, Growth & AI",
+              "startDate": "2026-11",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://flywheelmotion.com/#organization",
+                "name": "Flywheel Motion",
+                "url": "https://flywheelmotion.com/"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "Global SVP Engineering",
+              "startDate": "2020",
+              "endDate": "2022",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://www.adidas.com",
+                "name": "adidas",
+                "url": "https://www.adidas.com"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "Global Director of Technology",
+              "startDate": "2007",
+              "endDate": "2010",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://fantasy.co",
+                "name": "Fantasy",
+                "url": "https://fantasy.co/"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "President, Technology",
+              "startDate": "2010",
+              "endDate": "2018",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://www.hugeinc.com",
+                "name": "Huge",
+                "url": "https://www.hugeinc.com"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "Software Engineer",
+              "startDate": "2004",
+              "endDate": "2006",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://www.lhsystems.com",
+                "name": "Lufthansa Systems",
+                "url": "https://www.lhsystems.com"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "CTO (Incumbent)",
+              "startDate": "2019",
+              "endDate": "2020-11",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://momentinc.com",
+                "name": "Moment"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "Management Consultant",
+              "startDate": "2006",
+              "endDate": "2007",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://www.rolandberger.com",
+                "name": "Roland Berger",
+                "url": "https://www.rolandberger.com"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "OrganizationRole",
+              "roleName": "Chief Information Officer",
+              "startDate": "2018",
+              "endDate": "2019",
+              "memberOf": {
+                "@type": "Organization",
+                "@id": "https://www.sweetgreen.com",
+                "name": "sweetgreen",
+                "url": "https://www.sweetgreen.com"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Recent Engineering Activity",
+        "description": "Latest software development activity and commits from Thomas Prommer",
+        "itemListElement": [],
+        "numberOfItems": 0
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Recent Training Activity",
+        "description": "Latest athletic training activities and workouts from Thomas Prommer",
+        "itemListElement": [],
+        "numberOfItems": 0
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Schedule",
+        "name": "Upcoming Races",
+        "description": "Thomas Prommer's upcoming race schedule including marathons, triathlons, and HYROX events",
+        "scheduleTimezone": "America/Los_Angeles"
+      }
+    ]
+  },
+  "sitemap_total": 169,
+  "sitemap_sections": {
+    "": 1,
+    "cs/trenink": 1,
+    "de": 1,
+    "de/training": 38,
+    "en/about-thomas-prommer": 5,
+    "en/ask-tom": 1,
+    "en/newsletter": 1,
+    "en/press": 1,
+    "en/productivity": 3,
+    "en/tech": 23,
+    "en/training": 57,
+    "es/entrenamiento": 7,
+    "es/training": 4,
+    "fi/harjoittelu": 1,
+    "fr/entrainement": 6,
+    "fr/training": 4,
+    "hu/edzes": 1,
+    "id/training": 3,
+    "it/allenamento": 4,
+    "it/training": 1,
+    "ja/training": 1,
+    "pt": 1,
+    "pt/training": 2,
+    "pt/treinamento": 2
+  },
+  "llms_txt": "# Thomas Prommer\n\n> Technology executive (CTO/CIO) and AI strategy consultant, writing from practice on technology leadership and on hybrid endurance training — marathon, Ironman and HYROX.\n\nTwo content pillars, both written first-hand rather than aggregated:\n\n- **Tech** — technology leadership, AI strategy, the emerging Chief Technology & AI Officer role, interim leadership, executive search, and compensation benchmarks.\n- **Training** — hybrid athlete training, with the deepest coverage on HYROX: what it is, how it compares to CrossFit, race preparation, and city-by-city training guidance.\n\nContent is published in English with substantial translated coverage in German, Spanish, French, Portuguese and Italian, plus partial coverage in Dutch, Finnish, Swedish, Polish, Indonesian, Danish and Czech. English is the source of truth; translated pages mirror it under a language prefix (`/de/`, `/es/`, …).\n\n## Start here\n\n- [Home](https://prommer.net/): Overview of both pillars.\n- [About](https://prommer.net/en/about-thomas-prommer/): Background, roles, and how the two pillars connect.\n- [Advisory](https://prommer.net/en/services/advisory/): Advisory and interim engagements.\n- [Ask Tom](https://prommer.net/en/ask-tom/): Direct questions.\n- [Newsletter](https://prommer.net/en/newsletter/): Ongoing writing.\n\n## Technology leadership\n\n- [Tech section](https://prommer.net/en/tech/): Index of all technology-leadership writing (~159 English pages).\n- Topics covered: Chief Technology & AI Officer role definition, AI consulting and what an AI strategy consultant actually does, interim technology leadership and rates, technology executive search, and salary benchmarks for CTO, CIO, data engineer, DevOps and software engineering roles.\n\n## Hybrid endurance training\n\n- [Training section](https://prommer.net/en/training/): Index of all training writing (~489 English pages).\n- Topics covered: HYROX explained, HYROX vs CrossFit, race-specific preparation, marathon and Ironman training, and city-level training guides.\n\n## Contact and admin\n\n- [Book onboarding](https://prommer.net/book-onboarding/)\n- [Press](https://prommer.net/en/press/)\n- [Sitemap](https://prommer.net/en/sitemap/)\n- [Privacy](https://prommer.net/en/privacy/) · [Terms](https://prommer.net/en/terms/)\n\n## Related properties\n\n- [CTAIO](https://ctaio.dev/): Weekly newsletter on the CTO + CIO + AI convergence.\n- [We The Flywheel](https://wetheflywheel.com/): Group company.\n- [Flywheel Motion](https://flywheelmotion.com/): Discoverability practice.\n",
+  "link_checks": [
+    {
+      "url": "https://prommer.net/rss.xml",
+      "status": 404
+    },
+    {
+      "url": "https://prommer.net/feed.xml",
+      "status": 404
+    },
+    {
+      "url": "https://prommer.net/atom.xml",
+      "status": 404
+    },
+    {
+      "url": "https://prommer.net/en/services/advisory/",
+      "status": 410
+    },
+    {
+      "url": "https://prommer.net/en/newsletter/",
+      "status": 200
+    },
+    {
+      "url": "https://prommer.net/en/press/",
+      "status": 200
+    },
+    {
+      "url": "https://prommer.net/en/sitemap/",
+      "status": 200
+    },
+    {
+      "url": "https://prommer.net/book-onboarding/",
+      "status": 200
+    }
+  ],
+  "articles": [
+    {
+      "url": "https://prommer.net/en/tech/ai-agents-non-human-identity/",
+      "status": 200,
+      "ms": 673,
+      "bytes": 150481,
+      "cf_cache": "DYNAMIC",
+      "title": "My AI Agents Are Non-Human Identities. I Manage Them Like Insiders.",
+      "h1": "My AI Agents Are Non-Human Identities. I Manage Them Like Insiders.",
+      "description": "I run nine agentic coding hosts that change my sites every day. Microsoft now says frontier models cannot be trusted. Why I treat each agent as a non-human identity, and the four questions I ask about its authority.",
+      "og_image": "https://prommer.net/img/og/ai-agents-non-human-identity.jpg",
+      "canonical": "https://prommer.net/en/tech/ai-agents-non-human-identity/",
+      "date_published": "2026-10-21",
+      "date_modified": "2026-10-21",
+      "word_count": 1277,
+      "json_ld_blocks": 7,
+      "topic": "AI Agents"
+    },
+    {
+      "url": "https://prommer.net/en/tech/ai-bubble-or-buildout/",
+      "status": 200,
+      "ms": 1484,
+      "bytes": 152752,
+      "cf_cache": "DYNAMIC",
+      "title": "AI Bubble or Buildout? What Four Weeks of AI Investment Actually Bought",
+      "h1": "AI Bubble or Buildout? What Four Weeks of AI Investment Actually Bought",
+      "description": "From September 23 to October 21, 2026, the biggest AI deals bought power plants, cooling and security, not models. How I separate the bubble from the buildout: contract length, delivery dates and who holds the risk.",
+      "og_image": "https://prommer.net/img/og/ai-bubble-or-buildout.jpg",
+      "canonical": "https://prommer.net/en/tech/ai-bubble-or-buildout/",
+      "date_published": "2026-10-21",
+      "date_modified": "2026-10-21",
+      "word_count": 1496,
+      "json_ld_blocks": 7,
+      "topic": "Strategy"
+    },
+    {
+      "url": "https://prommer.net/en/tech/ai-compute-rent-vs-run/",
+      "status": 200,
+      "ms": 1267,
+      "bytes": 150665,
+      "cf_cache": "DYNAMIC",
+      "title": "What I Rent vs What I Run: An Operator's View of AI Compute",
+      "h1": "What I Rent vs What I Run: An Operator's View of AI Compute",
+      "description": "I rent models through one gateway, run a modest server and a laptop, and plan one local box. Why I skip neocloud GPUs, and what the power crunch means for small operators.",
+      "og_image": "https://prommer.net/img/og/ai-compute-rent-vs-run.jpg",
+      "canonical": "https://prommer.net/en/tech/ai-compute-rent-vs-run/",
+      "date_published": "2026-10-20",
+      "date_modified": "2026-10-20",
+      "word_count": 1416,
+      "json_ld_blocks": 7,
+      "topic": "Strategy"
+    },
+    {
+      "url": "https://prommer.net/en/tech/ai-consulting/",
+      "status": 200,
+      "ms": 6187,
+      "bytes": 173129,
+      "cf_cache": "DYNAMIC",
+      "title": "AI Strategy Consulting: What I Do and How It Works",
+      "h1": "AI Strategy Consulting: What I Do and How It Works",
+      "description": "An AI strategy consultant from inside the chair: what the work actually is, when it pays for itself, how to compare practitioners to MBB and Big 4 firms, and what to ask before you sign.",
+      "og_image": "https://prommer.net/img/og/ai-consulting-hub.jpg",
+      "canonical": "https://prommer.net/en/tech/ai-consulting/",
+      "date_published": "2026-05-28",
+      "date_modified": "2026-05-28",
+      "word_count": 3817,
+      "json_ld_blocks": 7,
+      "topic": "Strategy"
+    },
+    {
+      "url": "https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/",
+      "status": 200,
+      "ms": 2794,
+      "bytes": 166917,
+      "cf_cache": "DYNAMIC",
+      "title": "Enterprise AI Strategy: A Practical Framework for 2025",
+      "h1": "Enterprise AI Strategy: A Practical Framework for Technology Leaders",
+      "description": "Developing and executing AI strategy in enterprise environments. Frameworks, common pitfalls, and proven approaches from Fortune 500 tech leaders.",
+      "og_image": "https://prommer.net/img/og/guide-enterprise-ai.jpg",
+      "canonical": "https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/",
+      "date_published": "2024-12-20",
+      "date_modified": "2024-12-24",
+      "word_count": 1835,
+      "json_ld_blocks": 7,
+      "topic": "Strategy"
+    },
+    {
+      "url": "https://prommer.net/en/tech/deepfake-ceo-fraud/",
+      "status": 200,
+      "ms": 2932,
+      "bytes": 149579,
+      "cf_cache": "DYNAMIC",
+      "title": "Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector",
+      "h1": "Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector",
+      "description": "A cloned voice and a WhatsApp message cost Intesa Sanpaolo",
+      "og_image": "https://prommer.net/img/og/deepfake-ceo-fraud.jpg",
+      "canonical": "https://prommer.net/en/tech/deepfake-ceo-fraud/",
+      "date_published": "2026-10-21",
+      "date_modified": "2026-10-21",
+      "word_count": 1177,
+      "json_ld_blocks": 7,
+      "topic": "Security"
+    },
+    {
+      "url": "https://prommer.net/en/tech/founder-ads-personal-brand/",
+      "status": 200,
+      "ms": 1875,
+      "bytes": 157280,
+      "cf_cache": "DYNAMIC",
+      "title": "The Founder Is the Ad",
+      "h1": "The Founder Is the Ad",
+      "description": "An ad agency ranked every Meta ad format and put founder ads alone at the top. What the data really shows, my own profile-vs-company numbers, and why the company ends up running on the founder",
+      "og_image": "https://prommer.net/img/og/founder-ads-personal-brand.jpg",
+      "canonical": "https://prommer.net/en/tech/founder-ads-personal-brand/",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15",
+      "word_count": 2171,
+      "json_ld_blocks": 7,
+      "topic": "Strategy"
+    },
+    {
+      "url": "https://prommer.net/en/tech/fractional/ai-officer/",
+      "status": 200,
+      "ms": 2979,
+      "bytes": 178831,
+      "cf_cache": "DYNAMIC",
+      "title": "Fractional Chief AI Officer: When the CAIO Model Makes Sense",
+      "h1": "Fractional Chief AI Officer: When the CAIO Model Makes Sense",
+      "description": "Fractional Chief AI Officer from a practitioner who has held the CTAIO seat. When the CAIO model works, how it differs from CTO and CIO, what an engagement covers, and the spectrum from one-day AI advisor to full-time hire.",
+      "og_image": "https://prommer.net/img/og/fractional-ai-officer.jpg",
+      "canonical": "https://prommer.net/en/tech/fractional/ai-officer/",
+      "date_published": "2026-05-28",
+      "date_modified": "2026-05-28",
+      "word_count": 4339,
+      "json_ld_blocks": 7,
+      "topic": "Strategy"
+    },
+    {
+      "url": "https://prommer.net/en/tech/future-of-software-engineering/",
+      "status": 200,
+      "ms": 2909,
+      "bytes": 163977,
+      "cf_cache": "DYNAMIC",
+      "title": "The Future of Software Engineering: A Leader’s 2030 Read",
+      "h1": "The Future of Software Engineering: A Leader's Read on 2030",
+      "description": "By 2030, AI makes raw productivity table stakes. The differentiators move to judgment, orchestration, and creativity. A technology leader’s read on the shift.",
+      "og_image": "https://prommer.net/img/og/future-of-software-engineering.jpg",
+      "canonical": "https://prommer.net/en/tech/future-of-software-engineering/",
+      "date_published": "2026-05-30",
+      "date_modified": "2026-05-30",
+      "word_count": 3054,
+      "json_ld_blocks": 7,
+      "topic": "Leadership"
+    },
+    {
+      "url": "https://prommer.net/en/tech/guides/ai-strategy/",
+      "status": 200,
+      "ms": 3392,
+      "bytes": 176872,
+      "cf_cache": "DYNAMIC",
+      "title": "The Complete Guide to AI Strategy: From Vision to Value",
+      "h1": "The Complete Guide to AI Strategy: From Vision to Measurable Business Value",
+      "description": "Guide to developing and scaling AI strategy in enterprise organizations. Proven frameworks, common pitfalls, and how to accelerate AI transformation.",
+      "og_image": "https://prommer.net/img/og/guide-ai-strategy.jpg",
+      "canonical": "https://prommer.net/en/tech/guides/ai-strategy/",
+      "date_published": "2024-11-15",
+      "date_modified": "2024-12-24",
+      "word_count": 2031,
+      "json_ld_blocks": 7,
+      "topic": "Leadership"
+    },
+    {
+      "url": "https://prommer.net/en/tech/guides/context-engineering/",
+      "status": 200,
+      "ms": 2443,
+      "bytes": 166525,
+      "cf_cache": "DYNAMIC",
+      "title": "Context Engineering: The AI Skill Replacing Prompting",
+      "h1": "Context Engineering: The AI Skill Replacing Prompt Engineering in 2026",
+      "description": "Context engineering is replacing prompt engineering as the critical skill for reliable AI systems. Learn the methodology, tools, and applications.",
+      "og_image": "https://prommer.net/img/og/guide-context-engineering.jpg",
+      "canonical": "https://prommer.net/en/tech/guides/context-engineering/",
+      "date_published": "2026-01-29",
+      "date_modified": "2026-01-29",
+      "word_count": 1907,
+      "json_ld_blocks": 7,
+      "topic": "AI Agents"
+    },
+    {
+      "url": "https://prommer.net/en/tech/guides/vibe-coding-enterprise/",
+      "status": 200,
+      "ms": 2636,
+      "bytes": 190223,
+      "cf_cache": "DYNAMIC",
+      "title": "Vibe Coding or Spec-Driven? My Enterprise Playbook for 2026",
+      "h1": "Vibe Coding vs Spec-Driven Development: Enterprise Guide for Engineering Leaders",
+      "description": "Vibe coding ships fast. Specs ship product that survives Q4. How I think about governance for AI-assisted teams without grinding the whole thing to a halt.",
+      "og_image": "https://prommer.net/img/og/guide-vibe-coding.jpg",
+      "canonical": "https://prommer.net/en/tech/guides/vibe-coding-enterprise/",
+      "date_published": "2026-01-29",
+      "date_modified": "2026-12-29",
+      "word_count": 2224,
+      "json_ld_blocks": 8,
+      "topic": "AI Agents"
+    },
+    {
+      "url": "https://prommer.net/en/tech/messaging-platform-openness-ai-agents/",
+      "status": 200,
+      "ms": 1640,
+      "bytes": 162156,
+      "cf_cache": "DYNAMIC",
+      "title": "WhatsApp Has the Users. Telegram Has the Agents.",
+      "h1": "WhatsApp Has the Users. Telegram Has the Agents.",
+      "description": "Telegram just launched a News Feed. WhatsApp spent 2026 keeping rival AI assistants out until the EU forced it open. Why platform openness is the unlock for AI agents, and where Discord sits.",
+      "og_image": "https://prommer.net/img/og/messaging-platform-openness-ai-agents.jpg",
+      "canonical": "https://prommer.net/en/tech/messaging-platform-openness-ai-agents/",
+      "date_published": "2026-12-03",
+      "date_modified": "2026-12-03",
+      "word_count": 2682,
+      "json_ld_blocks": 7,
+      "topic": "AI Agents"
+    },
+    {
+      "url": "https://prommer.net/en/tech/predictability-is-a-lagging-indicator/",
+      "status": 200,
+      "ms": 1418,
+      "bytes": 152432,
+      "cf_cache": "DYNAMIC",
+      "title": "Predictability Is a Lagging Indicator",
+      "h1": "Predictability Is a Lagging Indicator",
+      "description": "Cagan frames it as predictability vs outcomes. My addition: delivery dates report in one quarter, outcomes two quarters later, so leaders grade the wrong half.",
+      "og_image": "https://prommer.net/img/og/predictability-is-a-lagging-indicator.jpg",
+      "canonical": "https://prommer.net/en/tech/predictability-is-a-lagging-indicator/",
+      "date_published": "2026-10-19",
+      "date_modified": "2026-10-19",
+      "word_count": 1598,
+      "json_ld_blocks": 7,
+      "topic": "Strategy"
+    },
+    {
+      "url": "https://prommer.net/en/tech/press/global-cio-100/",
+      "status": 200,
+      "ms": 1278,
+      "bytes": 83892,
+      "cf_cache": "DYNAMIC",
+      "title": "HotTopics Names Thomas Prommer Global CIO 2026 | Press",
+      "h1": "HotTopics Names Thomas Prommer Global CIO 2026",
+      "description": "Technology executive Thomas Prommer has been named HotTopics Global CIO 2026 — a peer-nominated, independently judged recognition of the world",
+      "og_image": "https://prommer.net/img/og/cio100-press-og.jpg",
+      "canonical": "https://prommer.net/en/tech/press/global-cio-100/",
+      "date_published": "2026-06-22T09:00:00-04:00",
+      "date_modified": "2026-06-22T09:00:00-04:00",
+      "word_count": 662,
+      "json_ld_blocks": 5,
+      "topic": "Press"
+    },
+    {
+      "url": "https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/",
+      "status": 200,
+      "ms": 1612,
+      "bytes": 86079,
+      "cf_cache": "DYNAMIC",
+      "title": "Thomas Prommer Named to the 2026 CTO Craft 100 | Press",
+      "h1": "Thomas Prommer Named to the 2026 CTO Craft 100",
+      "description": "Thomas Prommer is named to the 2026 CTO Craft 100 and is one of eight leaders interviewed in the report, alongside technology leaders from the World Bank Group, 1Password and the ATP Tour.",
+      "og_image": "https://prommer.net/img/og/cto-craft-100-press-og.jpg",
+      "canonical": "https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/",
+      "date_published": "2026-10-28T09:00:00+08:00",
+      "date_modified": "2026-10-30T09:00:00+08:00",
+      "word_count": 589,
+      "json_ld_blocks": 6,
+      "topic": "Press"
+    },
+    {
+      "url": "https://prommer.net/en/tech/recursive-self-improvement-vs-reinforcement-learning/",
+      "status": 200,
+      "ms": 1596,
+      "bytes": 154447,
+      "cf_cache": "DYNAMIC",
+      "title": "Recursive Self-Improvement Is Not Reinforcement Learning",
+      "h1": "Recursive Self-Improvement Is Not Reinforcement Learning",
+      "description": "Reinforcement learning gets better at a game someone else scores. Recursive self-improvement rewrites the player and, if you let it, the scoring. My view on where the line sits.",
+      "og_image": "https://prommer.net/img/og/recursive-self-improvement-vs-reinforcement-learning.jpg",
+      "canonical": "https://prommer.net/en/tech/recursive-self-improvement-vs-reinforcement-learning/",
+      "date_published": "2026-10-31",
+      "date_modified": "2026-10-31",
+      "word_count": 1711,
+      "json_ld_blocks": 7,
+      "topic": "Leadership"
+    },
+    {
+      "url": "https://prommer.net/en/tech/services/chief-technology-ai-officer/",
+      "status": 200,
+      "ms": 1143,
+      "bytes": 116334,
+      "cf_cache": "DYNAMIC",
+      "title": "Chief Technology & AI Officer (CTAIO)",
+      "h1": "Chief Technology & AI Officer",
+      "description": "Chief Technology & AI Officer (CTAIO) combining CTO and CAIO into one strategic role. 20+ years leading engineering at Fortune 500 scale.",
+      "og_image": "https://prommer.net/img/thomas-prommer-cto-hybrid-athlete-og.jpg",
+      "canonical": "https://prommer.net/en/tech/services/chief-technology-ai-officer/",
+      "date_published": null,
+      "date_modified": null,
+      "word_count": 1845,
+      "json_ld_blocks": 4,
+      "topic": "Services"
+    },
+    {
+      "url": "https://prommer.net/en/tech/services/expert-consultation/marketing-technology/",
+      "status": 200,
+      "ms": 1442,
+      "bytes": 281240,
+      "cf_cache": "DYNAMIC",
+      "title": "Marketing Technology Expert Consultation",
+      "h1": "Marketing Technology Expert Consultation",
+      "description": "Book an expert consultation on marketing technology. Marketing automation, analytics, personalization, CDP, and SEO. Top 1% expert network contributor.",
+      "og_image": "https://prommer.net/img/thomas-prommer-cto-hybrid-athlete-og.jpg",
+      "canonical": "https://prommer.net/en/tech/services/expert-consultation/marketing-technology/",
+      "date_published": null,
+      "date_modified": null,
+      "word_count": 2014,
+      "json_ld_blocks": 3,
+      "topic": "Services"
+    },
+    {
+      "url": "https://prommer.net/en/tech/services/fractional-cio/",
+      "status": 200,
+      "ms": 1035,
+      "bytes": 102075,
+      "cf_cache": "DYNAMIC",
+      "title": "Fractional CIO Services | IT Strategy & Transformation",
+      "h1": "Fractional CIO Services",
+      "description": "Fractional CIO services for enterprises needing IT leadership. Former Sweetgreen CIO with enterprise systems and digital transformation experience.",
+      "og_image": "https://prommer.net/img/thomas-prommer-cto-hybrid-athlete-og.jpg",
+      "canonical": "https://prommer.net/en/tech/services/fractional-cio/",
+      "date_published": null,
+      "date_modified": null,
+      "word_count": 1010,
+      "json_ld_blocks": 4,
+      "topic": "Services"
+    }
+  ]
+}

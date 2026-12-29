@@ -1,0 +1,34 @@
+# Thomas Prommer
+
+> Technology executive (CTO/CIO) and AI strategy consultant writing first-hand on AI-native operations, agentic engineering, and hybrid endurance training (marathon, Ironman, HYROX).
+
+## Feeds & Discovery
+- [RSS 2.0 Feed](https://prommer.net/rss.xml): Tech & AI essays and press updates.
+- [Atom 1.0 Feed](https://prommer.net/atom.xml): Tech & AI essays and press updates.
+- [Sitemap](https://prommer.net/sitemap.xml): 169 indexed URLs currently in sitemap-0.xml.
+
+## Start here
+- [Home](https://prommer.net/): Overview of both pillars.
+- [About](https://prommer.net/en/about-thomas-prommer/): Background, roles, and how both pillars connect.
+- [Fractional CIO](https://prommer.net/en/tech/services/fractional-cio/): Active advisory & IT strategy page (replaces dead /en/services/advisory/ HTTP 410).
+- [CTAIO Services](https://prommer.net/en/tech/services/chief-technology-ai-officer/): Active Chief Technology & AI Officer page.
+- [Ask Tom](https://prommer.net/en/ask-tom/): Direct questions.
+- [Press & Speaking](https://prommer.net/en/press/speaking/): Panels, conferences, and media kit.
+
+## Technology leadership (23 indexed URLs under /en/tech/)
+- [The Founder Is the Ad](https://prommer.net/en/tech/founder-ads-personal-brand/): An ad agency ranked every Meta ad format and put founder ads alone at the top. What the data really shows, my own profile-vs-company numbers, and why the company ends up running on the founder
+- [WhatsApp Has the Users. Telegram Has the Agents.](https://prommer.net/en/tech/messaging-platform-openness-ai-agents/): Telegram just launched a News Feed. WhatsApp spent 2026 keeping rival AI assistants out until the EU forced it open. Why platform openness is the unlock for AI agents, and where Discord sits.
+- [Recursive Self-Improvement Is Not Reinforcement Learning](https://prommer.net/en/tech/recursive-self-improvement-vs-reinforcement-learning/): Reinforcement learning gets better at a game someone else scores. Recursive self-improvement rewrites the player and, if you let it, the scoring. My view on where the line sits.
+- [Thomas Prommer Named to the 2026 CTO Craft 100 | Press](https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/): Thomas Prommer is named to the 2026 CTO Craft 100 and is one of eight leaders interviewed in the report, alongside technology leaders from the World Bank Group, 1Password and the ATP Tour.
+- [My AI Agents Are Non-Human Identities. I Manage Them Like Insiders.](https://prommer.net/en/tech/ai-agents-non-human-identity/): I run nine agentic coding hosts that change my sites every day. Microsoft now says frontier models cannot be trusted. Why I treat each agent as a non-human identity, and the four questions I ask about its authority.
+- [AI Bubble or Buildout? What Four Weeks of AI Investment Actually Bought](https://prommer.net/en/tech/ai-bubble-or-buildout/): From September 23 to October 21, 2026, the biggest AI deals bought power plants, cooling and security, not models. How I separate the bubble from the buildout: contract length, delivery dates and who holds the risk.
+- [Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector](https://prommer.net/en/tech/deepfake-ceo-fraud/): A cloned voice and a WhatsApp message cost Intesa Sanpaolo
+- [What I Rent vs What I Run: An Operator's View of AI Compute](https://prommer.net/en/tech/ai-compute-rent-vs-run/): I rent models through one gateway, run a modest server and a laptop, and plan one local box. Why I skip neocloud GPUs, and what the power crunch means for small operators.
+
+## Hybrid endurance training (57 indexed URLs under /en/training/)
+- [Training section](https://prommer.net/en/training/): HYROX, marathon, and Ironman preparation guides.
+
+## Related properties
+- [We The Flywheel](https://wetheflywheel.com/): AI-native, agentic-led digital studio.
+- [CTAIO](https://ctaio.dev/): Community and newsletter on the CTO + CIO + AI convergence.
+- [Flywheel Motion](https://flywheelmotion.com/): Discoverability practice.

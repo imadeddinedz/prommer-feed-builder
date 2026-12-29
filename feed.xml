@@ -5,127 +5,143 @@
     <link>https://prommer.net/en/tech/</link>
     <description>Essays on AI-native operations, agentic engineering, and tech leadership from prommer.net.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:47:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:49:33 +0000</lastBuildDate>
     <atom:link href="https://prommer.net/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>AI Agents Non Human Identity</title>
-      <link>https://prommer.net/en/tech/ai-agents-non-human-identity/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/ai-agents-non-human-identity/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>AI Bubble Or Buildout</title>
-      <link>https://prommer.net/en/tech/ai-bubble-or-buildout/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/ai-bubble-or-buildout/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>AI Compute Rent Vs Run</title>
-      <link>https://prommer.net/en/tech/ai-compute-rent-vs-run/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/ai-compute-rent-vs-run/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>AI Consulting</title>
-      <link>https://prommer.net/en/tech/ai-consulting/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/ai-consulting/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Enterprise AI Strategy</title>
-      <link>https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Deepfake CEO Fraud</title>
-      <link>https://prommer.net/en/tech/deepfake-ceo-fraud/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/deepfake-ceo-fraud/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Founder Ads Personal Brand</title>
+      <title>The Founder Is the Ad</title>
       <link>https://prommer.net/en/tech/founder-ads-personal-brand/</link>
       <guid isPermaLink="true">https://prommer.net/en/tech/founder-ads-personal-brand/</guid>
-      <category>Tech &amp; AI</category>
+      <description>An ad agency ranked every Meta ad format and put founder ads alone at the top. What the data really shows, my own profile-vs-company numbers, and why the company ends up running on the founder</description>
+      <category>Strategy</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>AI Officer</title>
-      <link>https://prommer.net/en/tech/fractional/ai-officer/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/fractional/ai-officer/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Future Of Software Engineering</title>
-      <link>https://prommer.net/en/tech/future-of-software-engineering/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/future-of-software-engineering/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>AI Strategy</title>
-      <link>https://prommer.net/en/tech/guides/ai-strategy/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/guides/ai-strategy/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Context Engineering</title>
-      <link>https://prommer.net/en/tech/guides/context-engineering/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/guides/context-engineering/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Vibe Coding Enterprise</title>
-      <link>https://prommer.net/en/tech/guides/vibe-coding-enterprise/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/guides/vibe-coding-enterprise/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Messaging Platform Openness AI Agents</title>
+      <title>WhatsApp Has the Users. Telegram Has the Agents.</title>
       <link>https://prommer.net/en/tech/messaging-platform-openness-ai-agents/</link>
       <guid isPermaLink="true">https://prommer.net/en/tech/messaging-platform-openness-ai-agents/</guid>
-      <category>Tech &amp; AI</category>
+      <description>Telegram just launched a News Feed. WhatsApp spent 2026 keeping rival AI assistants out until the EU forced it open. Why platform openness is the unlock for AI agents, and where Discord sits.</description>
+      <category>AI Agents</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Predictability Is A Lagging Indicator</title>
-      <link>https://prommer.net/en/tech/predictability-is-a-lagging-indicator/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/predictability-is-a-lagging-indicator/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Global CIO 100</title>
-      <link>https://prommer.net/en/tech/press/global-cio-100/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/press/global-cio-100/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Thomas Prommer Awarded CTO Craft 100 2026</title>
-      <link>https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/</guid>
-      <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Recursive Self Improvement Vs Reinforcement Learning</title>
+      <title>Recursive Self-Improvement Is Not Reinforcement Learning</title>
       <link>https://prommer.net/en/tech/recursive-self-improvement-vs-reinforcement-learning/</link>
       <guid isPermaLink="true">https://prommer.net/en/tech/recursive-self-improvement-vs-reinforcement-learning/</guid>
-      <category>Tech &amp; AI</category>
+      <description>Reinforcement learning gets better at a game someone else scores. Recursive self-improvement rewrites the player and, if you let it, the scoring. My view on where the line sits.</description>
+      <category>Leadership</category>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Chief Technology AI Officer</title>
-      <link>https://prommer.net/en/tech/services/chief-technology-ai-officer/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/services/chief-technology-ai-officer/</guid>
-      <category>Tech &amp; AI</category>
+      <title>Thomas Prommer Named to the 2026 CTO Craft 100 | Press</title>
+      <link>https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/</guid>
+      <description>Thomas Prommer is named to the 2026 CTO Craft 100 and is one of eight leaders interviewed in the report, alongside technology leaders from the World Bank Group, 1Password and the ATP Tour.</description>
+      <category>Press</category>
+      <pubDate>Wed, 28 Oct 2026 09:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>Marketing Technology</title>
-      <link>https://prommer.net/en/tech/services/expert-consultation/marketing-technology/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/services/expert-consultation/marketing-technology/</guid>
-      <category>Tech &amp; AI</category>
+      <title>My AI Agents Are Non-Human Identities. I Manage Them Like Insiders.</title>
+      <link>https://prommer.net/en/tech/ai-agents-non-human-identity/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/ai-agents-non-human-identity/</guid>
+      <description>I run nine agentic coding hosts that change my sites every day. Microsoft now says frontier models cannot be trusted. Why I treat each agent as a non-human identity, and the four questions I ask about its authority.</description>
+      <category>AI Agents</category>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Fractional CIO</title>
-      <link>https://prommer.net/en/tech/services/fractional-cio/</link>
-      <guid isPermaLink="true">https://prommer.net/en/tech/services/fractional-cio/</guid>
-      <category>Tech &amp; AI</category>
+      <title>AI Bubble or Buildout? What Four Weeks of AI Investment Actually Bought</title>
+      <link>https://prommer.net/en/tech/ai-bubble-or-buildout/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/ai-bubble-or-buildout/</guid>
+      <description>From September 23 to October 21, 2026, the biggest AI deals bought power plants, cooling and security, not models. How I separate the bubble from the buildout: contract length, delivery dates and who holds the risk.</description>
+      <category>Strategy</category>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector</title>
+      <link>https://prommer.net/en/tech/deepfake-ceo-fraud/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/deepfake-ceo-fraud/</guid>
+      <description>A cloned voice and a WhatsApp message cost Intesa Sanpaolo</description>
+      <category>Security</category>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What I Rent vs What I Run: An Operator's View of AI Compute</title>
+      <link>https://prommer.net/en/tech/ai-compute-rent-vs-run/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/ai-compute-rent-vs-run/</guid>
+      <description>I rent models through one gateway, run a modest server and a laptop, and plan one local box. Why I skip neocloud GPUs, and what the power crunch means for small operators.</description>
+      <category>Strategy</category>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Predictability Is a Lagging Indicator</title>
+      <link>https://prommer.net/en/tech/predictability-is-a-lagging-indicator/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/predictability-is-a-lagging-indicator/</guid>
+      <description>Cagan frames it as predictability vs outcomes. My addition: delivery dates report in one quarter, outcomes two quarters later, so leaders grade the wrong half.</description>
+      <category>Strategy</category>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>HotTopics Names Thomas Prommer Global CIO 2026 | Press</title>
+      <link>https://prommer.net/en/tech/press/global-cio-100/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/press/global-cio-100/</guid>
+      <description>Technology executive Thomas Prommer has been named HotTopics Global CIO 2026 — a peer-nominated, independently judged recognition of the world</description>
+      <category>Press</category>
+      <pubDate>Mon, 22 Jun 2026 09:00:00 -0400</pubDate>
+    </item>
+    <item>
+      <title>The Future of Software Engineering: A Leader’s 2030 Read</title>
+      <link>https://prommer.net/en/tech/future-of-software-engineering/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/future-of-software-engineering/</guid>
+      <description>By 2030, AI makes raw productivity table stakes. The differentiators move to judgment, orchestration, and creativity. A technology leader’s read on the shift.</description>
+      <category>Leadership</category>
+      <pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Strategy Consulting: What I Do and How It Works</title>
+      <link>https://prommer.net/en/tech/ai-consulting/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/ai-consulting/</guid>
+      <description>An AI strategy consultant from inside the chair: what the work actually is, when it pays for itself, how to compare practitioners to MBB and Big 4 firms, and what to ask before you sign.</description>
+      <category>Strategy</category>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fractional Chief AI Officer: When the CAIO Model Makes Sense</title>
+      <link>https://prommer.net/en/tech/fractional/ai-officer/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/fractional/ai-officer/</guid>
+      <description>Fractional Chief AI Officer from a practitioner who has held the CTAIO seat. When the CAIO model works, how it differs from CTO and CIO, what an engagement covers, and the spectrum from one-day AI advisor to full-time hire.</description>
+      <category>Strategy</category>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Context Engineering: The AI Skill Replacing Prompting</title>
+      <link>https://prommer.net/en/tech/guides/context-engineering/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/guides/context-engineering/</guid>
+      <description>Context engineering is replacing prompt engineering as the critical skill for reliable AI systems. Learn the methodology, tools, and applications.</description>
+      <category>AI Agents</category>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vibe Coding or Spec-Driven? My Enterprise Playbook for 2026</title>
+      <link>https://prommer.net/en/tech/guides/vibe-coding-enterprise/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/guides/vibe-coding-enterprise/</guid>
+      <description>Vibe coding ships fast. Specs ship product that survives Q4. How I think about governance for AI-assisted teams without grinding the whole thing to a halt.</description>
+      <category>AI Agents</category>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enterprise AI Strategy: A Practical Framework for 2025</title>
+      <link>https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/</guid>
+      <description>Developing and executing AI strategy in enterprise environments. Frameworks, common pitfalls, and proven approaches from Fortune 500 tech leaders.</description>
+      <category>Strategy</category>
+      <pubDate>Fri, 20 Dec 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Complete Guide to AI Strategy: From Vision to Value</title>
+      <link>https://prommer.net/en/tech/guides/ai-strategy/</link>
+      <guid isPermaLink="true">https://prommer.net/en/tech/guides/ai-strategy/</guid>
+      <description>Guide to developing and scaling AI strategy in enterprise organizations. Proven frameworks, common pitfalls, and how to accelerate AI transformation.</description>
+      <category>Leadership</category>
+      <pubDate>Fri, 15 Nov 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

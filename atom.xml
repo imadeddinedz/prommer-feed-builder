@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://prommer.net/en/tech/</id>
+  <title>Thomas Prommer - Tech &amp; AI</title>
+  <subtitle>Essays on AI-native operations, agentic engineering, and tech leadership.</subtitle>
+  <link href="https://prommer.net/en/tech/" rel="alternate" />
+  <link href="https://prommer.net/atom.xml" rel="self" />
+  <updated>2026-12-29T00:49:33Z</updated>
+  <author>
+    <name>Thomas Prommer</name>
+  </author>
+  <entry>
+    <id>https://prommer.net/en/tech/founder-ads-personal-brand/</id>
+    <title>The Founder Is the Ad</title>
+    <link href="https://prommer.net/en/tech/founder-ads-personal-brand/" rel="alternate" />
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <category term="Strategy" />
+    <summary>An ad agency ranked every Meta ad format and put founder ads alone at the top. What the data really shows, my own profile-vs-company numbers, and why the company ends up running on the founder</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/messaging-platform-openness-ai-agents/</id>
+    <title>WhatsApp Has the Users. Telegram Has the Agents.</title>
+    <link href="https://prommer.net/en/tech/messaging-platform-openness-ai-agents/" rel="alternate" />
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-12-03T00:00:00Z</published>
+    <category term="AI Agents" />
+    <summary>Telegram just launched a News Feed. WhatsApp spent 2026 keeping rival AI assistants out until the EU forced it open. Why platform openness is the unlock for AI agents, and where Discord sits.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/recursive-self-improvement-vs-reinforcement-learning/</id>
+    <title>Recursive Self-Improvement Is Not Reinforcement Learning</title>
+    <link href="https://prommer.net/en/tech/recursive-self-improvement-vs-reinforcement-learning/" rel="alternate" />
+    <updated>2026-10-31T00:00:00Z</updated>
+    <published>2026-10-31T00:00:00Z</published>
+    <category term="Leadership" />
+    <summary>Reinforcement learning gets better at a game someone else scores. Recursive self-improvement rewrites the player and, if you let it, the scoring. My view on where the line sits.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/</id>
+    <title>Thomas Prommer Named to the 2026 CTO Craft 100 | Press</title>
+    <link href="https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/" rel="alternate" />
+    <updated>2026-10-30T09:00:00+08:00</updated>
+    <published>2026-10-28T09:00:00+08:00</published>
+    <category term="Press" />
+    <summary>Thomas Prommer is named to the 2026 CTO Craft 100 and is one of eight leaders interviewed in the report, alongside technology leaders from the World Bank Group, 1Password and the ATP Tour.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/ai-agents-non-human-identity/</id>
+    <title>My AI Agents Are Non-Human Identities. I Manage Them Like Insiders.</title>
+    <link href="https://prommer.net/en/tech/ai-agents-non-human-identity/" rel="alternate" />
+    <updated>2026-10-21T00:00:00Z</updated>
+    <published>2026-10-21T00:00:00Z</published>
+    <category term="AI Agents" />
+    <summary>I run nine agentic coding hosts that change my sites every day. Microsoft now says frontier models cannot be trusted. Why I treat each agent as a non-human identity, and the four questions I ask about its authority.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/ai-bubble-or-buildout/</id>
+    <title>AI Bubble or Buildout? What Four Weeks of AI Investment Actually Bought</title>
+    <link href="https://prommer.net/en/tech/ai-bubble-or-buildout/" rel="alternate" />
+    <updated>2026-10-21T00:00:00Z</updated>
+    <published>2026-10-21T00:00:00Z</published>
+    <category term="Strategy" />
+    <summary>From September 23 to October 21, 2026, the biggest AI deals bought power plants, cooling and security, not models. How I separate the bubble from the buildout: contract length, delivery dates and who holds the risk.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/deepfake-ceo-fraud/</id>
+    <title>Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector</title>
+    <link href="https://prommer.net/en/tech/deepfake-ceo-fraud/" rel="alternate" />
+    <updated>2026-10-21T00:00:00Z</updated>
+    <published>2026-10-21T00:00:00Z</published>
+    <category term="Security" />
+    <summary>A cloned voice and a WhatsApp message cost Intesa Sanpaolo</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/ai-compute-rent-vs-run/</id>
+    <title>What I Rent vs What I Run: An Operator's View of AI Compute</title>
+    <link href="https://prommer.net/en/tech/ai-compute-rent-vs-run/" rel="alternate" />
+    <updated>2026-10-20T00:00:00Z</updated>
+    <published>2026-10-20T00:00:00Z</published>
+    <category term="Strategy" />
+    <summary>I rent models through one gateway, run a modest server and a laptop, and plan one local box. Why I skip neocloud GPUs, and what the power crunch means for small operators.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/predictability-is-a-lagging-indicator/</id>
+    <title>Predictability Is a Lagging Indicator</title>
+    <link href="https://prommer.net/en/tech/predictability-is-a-lagging-indicator/" rel="alternate" />
+    <updated>2026-10-19T00:00:00Z</updated>
+    <published>2026-10-19T00:00:00Z</published>
+    <category term="Strategy" />
+    <summary>Cagan frames it as predictability vs outcomes. My addition: delivery dates report in one quarter, outcomes two quarters later, so leaders grade the wrong half.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/press/global-cio-100/</id>
+    <title>HotTopics Names Thomas Prommer Global CIO 2026 | Press</title>
+    <link href="https://prommer.net/en/tech/press/global-cio-100/" rel="alternate" />
+    <updated>2026-06-22T09:00:00-04:00</updated>
+    <published>2026-06-22T09:00:00-04:00</published>
+    <category term="Press" />
+    <summary>Technology executive Thomas Prommer has been named HotTopics Global CIO 2026 — a peer-nominated, independently judged recognition of the world</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/future-of-software-engineering/</id>
+    <title>The Future of Software Engineering: A Leader’s 2030 Read</title>
+    <link href="https://prommer.net/en/tech/future-of-software-engineering/" rel="alternate" />
+    <updated>2026-05-30T00:00:00Z</updated>
+    <published>2026-05-30T00:00:00Z</published>
+    <category term="Leadership" />
+    <summary>By 2030, AI makes raw productivity table stakes. The differentiators move to judgment, orchestration, and creativity. A technology leader’s read on the shift.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/ai-consulting/</id>
+    <title>AI Strategy Consulting: What I Do and How It Works</title>
+    <link href="https://prommer.net/en/tech/ai-consulting/" rel="alternate" />
+    <updated>2026-05-28T00:00:00Z</updated>
+    <published>2026-05-28T00:00:00Z</published>
+    <category term="Strategy" />
+    <summary>An AI strategy consultant from inside the chair: what the work actually is, when it pays for itself, how to compare practitioners to MBB and Big 4 firms, and what to ask before you sign.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/fractional/ai-officer/</id>
+    <title>Fractional Chief AI Officer: When the CAIO Model Makes Sense</title>
+    <link href="https://prommer.net/en/tech/fractional/ai-officer/" rel="alternate" />
+    <updated>2026-05-28T00:00:00Z</updated>
+    <published>2026-05-28T00:00:00Z</published>
+    <category term="Strategy" />
+    <summary>Fractional Chief AI Officer from a practitioner who has held the CTAIO seat. When the CAIO model works, how it differs from CTO and CIO, what an engagement covers, and the spectrum from one-day AI advisor to full-time hire.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/guides/context-engineering/</id>
+    <title>Context Engineering: The AI Skill Replacing Prompting</title>
+    <link href="https://prommer.net/en/tech/guides/context-engineering/" rel="alternate" />
+    <updated>2026-01-29T00:00:00Z</updated>
+    <published>2026-01-29T00:00:00Z</published>
+    <category term="AI Agents" />
+    <summary>Context engineering is replacing prompt engineering as the critical skill for reliable AI systems. Learn the methodology, tools, and applications.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/guides/vibe-coding-enterprise/</id>
+    <title>Vibe Coding or Spec-Driven? My Enterprise Playbook for 2026</title>
+    <link href="https://prommer.net/en/tech/guides/vibe-coding-enterprise/" rel="alternate" />
+    <updated>2026-12-29T00:00:00Z</updated>
+    <published>2026-01-29T00:00:00Z</published>
+    <category term="AI Agents" />
+    <summary>Vibe coding ships fast. Specs ship product that survives Q4. How I think about governance for AI-assisted teams without grinding the whole thing to a halt.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/</id>
+    <title>Enterprise AI Strategy: A Practical Framework for 2025</title>
+    <link href="https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/" rel="alternate" />
+    <updated>2024-12-24T00:00:00Z</updated>
+    <published>2024-12-20T00:00:00Z</published>
+    <category term="Strategy" />
+    <summary>Developing and executing AI strategy in enterprise environments. Frameworks, common pitfalls, and proven approaches from Fortune 500 tech leaders.</summary>
+  </entry>
+  <entry>
+    <id>https://prommer.net/en/tech/guides/ai-strategy/</id>
+    <title>The Complete Guide to AI Strategy: From Vision to Value</title>
+    <link href="https://prommer.net/en/tech/guides/ai-strategy/" rel="alternate" />
+    <updated>2024-12-24T00:00:00Z</updated>
+    <published>2024-11-15T00:00:00Z</published>
+    <category term="Leadership" />
+    <summary>Guide to developing and scaling AI strategy in enterprise organizations. Proven frameworks, common pitfalls, and how to accelerate AI transformation.</summary>
+  </entry>
+</feed>

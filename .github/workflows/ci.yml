@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        run: python3 -m unittest test_build_feed.py -v
+      - name: Rebuild deterministically from fixture & validate XML/JSON
+        run: |
+          python3 build_feed.py --offline
+          python3 -c "import xml.etree.ElementTree as ET, json; ET.parse('feed.xml'); ET.parse('atom.xml'); json.load(open('schema-graph.json')); json.load(open('audit.json')); print('ALL OUTPUTS VALID')"
