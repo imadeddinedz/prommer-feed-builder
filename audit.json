@@ -4,7 +4,7 @@
   "home": {
     "status": 200,
     "ms": 1669,
-    "bytes": 432675,
+    "bytes": 433197,
     "cf_cache_status": "DYNAMIC",
     "cache_control": "public, max-age=86400, s-maxage=604800, stale-while-revalidate=604800",
     "json_ld_blocks_before": 14,
@@ -19,7 +19,7 @@
   "cache_summary": {
     "pages_checked": 21,
     "cf_dynamic_count": 21,
-    "median_article_ms": 1640,
+    "median_article_ms": 1626,
     "slowest_article_url": "https://prommer.net/en/tech/ai-consulting/",
     "slowest_article_ms": 6187
   },
@@ -73,7 +73,8 @@
     },
     {
       "url": "https://prommer.net/en/services/advisory/",
-      "status": 410
+      "status": 410,
+      "method": "GET"
     },
     {
       "url": "https://prommer.net/en/newsletter/",
@@ -90,6 +91,16 @@
     {
       "url": "https://prommer.net/book-onboarding/",
       "status": 200
+    },
+    {
+      "url": "https://prommer.net/en/press/speaking/",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://prommer.net/sitemap-0.xml",
+      "status": 200,
+      "method": "HEAD"
     }
   ],
   "entries": [
@@ -97,11 +108,11 @@
       "url": "https://prommer.net/en/tech/founder-ads-personal-brand/",
       "status": 200,
       "ms": 1875,
-      "bytes": 157280,
+      "bytes": 157352,
       "cf_cache": "DYNAMIC",
       "title": "The Founder Is the Ad",
       "h1": "The Founder Is the Ad",
-      "description": "An ad agency ranked every Meta ad format and put founder ads alone at the top. What the data really shows, my own profile-vs-company numbers, and why the company ends up running on the founder",
+      "description": "An ad agency ranked every Meta ad format and put founder ads alone at the top. What the data really shows, my own profile-vs-company numbers, and why the company ends up running on the founder's brand.",
       "og_image": "https://prommer.net/img/og/founder-ads-personal-brand.jpg",
       "canonical": "https://prommer.net/en/tech/founder-ads-personal-brand/",
       "date_published": "2026-12-15",
@@ -199,11 +210,11 @@
       "url": "https://prommer.net/en/tech/deepfake-ceo-fraud/",
       "status": 200,
       "ms": 2932,
-      "bytes": 149579,
+      "bytes": 149670,
       "cf_cache": "DYNAMIC",
       "title": "Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector",
       "h1": "Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector",
-      "description": "A cloned voice and a WhatsApp message cost Intesa Sanpaolo",
+      "description": "A cloned voice and a WhatsApp message cost Intesa Sanpaolo's private bank €95 million. As a former CIO, here is why I would fix the payment process before buying deepfake detection, and the four rules I would put in place first.",
       "og_image": "https://prommer.net/img/og/deepfake-ceo-fraud.jpg",
       "canonical": "https://prommer.net/en/tech/deepfake-ceo-fraud/",
       "date_published": "2026-10-21",
@@ -250,11 +261,11 @@
       "url": "https://prommer.net/en/tech/press/global-cio-100/",
       "status": 200,
       "ms": 1278,
-      "bytes": 83892,
+      "bytes": 83957,
       "cf_cache": "DYNAMIC",
       "title": "HotTopics Names Thomas Prommer Global CIO 2026 | Press",
       "h1": "HotTopics Names Thomas Prommer Global CIO 2026",
-      "description": "Technology executive Thomas Prommer has been named HotTopics Global CIO 2026 — a peer-nominated, independently judged recognition of the world",
+      "description": "Technology executive Thomas Prommer has been named HotTopics Global CIO 2026 — a peer-nominated, independently judged recognition of the world's most influential digital, technology, and AI leaders.",
       "og_image": "https://prommer.net/img/og/cio100-press-og.jpg",
       "canonical": "https://prommer.net/en/tech/press/global-cio-100/",
       "date_published": "2026-06-22T09:00:00-04:00",
@@ -492,11 +503,11 @@
       "url": "https://prommer.net/en/tech/deepfake-ceo-fraud/",
       "status": 200,
       "ms": 2932,
-      "bytes": 149579,
+      "bytes": 149670,
       "cf_cache": "DYNAMIC",
       "title": "Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector",
       "h1": "Deepfake CEO Fraud: The Callback Rule I'd Install Before Buying Any Detector",
-      "description": "A cloned voice and a WhatsApp message cost Intesa Sanpaolo",
+      "description": "A cloned voice and a WhatsApp message cost Intesa Sanpaolo's private bank €95 million. As a former CIO, here is why I would fix the payment process before buying deepfake detection, and the four rules I would put in place first.",
       "og_image": "https://prommer.net/img/og/deepfake-ceo-fraud.jpg",
       "canonical": "https://prommer.net/en/tech/deepfake-ceo-fraud/",
       "date_published": "2026-10-21",
@@ -577,11 +588,11 @@
       "url": "https://prommer.net/en/tech/founder-ads-personal-brand/",
       "status": 200,
       "ms": 1875,
-      "bytes": 157280,
+      "bytes": 157352,
       "cf_cache": "DYNAMIC",
       "title": "The Founder Is the Ad",
       "h1": "The Founder Is the Ad",
-      "description": "An ad agency ranked every Meta ad format and put founder ads alone at the top. What the data really shows, my own profile-vs-company numbers, and why the company ends up running on the founder",
+      "description": "An ad agency ranked every Meta ad format and put founder ads alone at the top. What the data really shows, my own profile-vs-company numbers, and why the company ends up running on the founder's brand.",
       "og_image": "https://prommer.net/img/og/founder-ads-personal-brand.jpg",
       "canonical": "https://prommer.net/en/tech/founder-ads-personal-brand/",
       "date_published": "2026-12-15",
@@ -696,11 +707,11 @@
       "url": "https://prommer.net/en/tech/press/global-cio-100/",
       "status": 200,
       "ms": 1278,
-      "bytes": 83892,
+      "bytes": 83957,
       "cf_cache": "DYNAMIC",
       "title": "HotTopics Names Thomas Prommer Global CIO 2026 | Press",
       "h1": "HotTopics Names Thomas Prommer Global CIO 2026",
-      "description": "Technology executive Thomas Prommer has been named HotTopics Global CIO 2026 — a peer-nominated, independently judged recognition of the world",
+      "description": "Technology executive Thomas Prommer has been named HotTopics Global CIO 2026 — a peer-nominated, independently judged recognition of the world's most influential digital, technology, and AI leaders.",
       "og_image": "https://prommer.net/img/og/cio100-press-og.jpg",
       "canonical": "https://prommer.net/en/tech/press/global-cio-100/",
       "date_published": "2026-06-22T09:00:00-04:00",

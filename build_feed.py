@@ -13,6 +13,7 @@ import concurrent.futures
 import html
 import json
 import re
+import statistics
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -28,15 +29,41 @@ ROOT = Path(__file__).resolve().parent
 FIXTURE_PATH = ROOT / "fixtures" / "snapshot_2026_12_29.json"
 
 
-def fetch(url: str, timeout: int = 15) -> tuple[int, int, dict[str, str], str]:
+def fetch(url: str, timeout: int = 15) -> tuple[int, int, dict[str, str], bytes]:
     t0 = time.time()
     req = urllib.request.Request(
-        url, headers={"User-Agent": "Mozilla/5.0 (compatible; prommer-feed-builder/2.0)"}
+        url, headers={"User-Agent": "Mozilla/5.0 (compatible; prommer-feed-builder/3.0)"}
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        body = resp.read().decode("utf-8", "ignore")
+        raw_bytes = resp.read()
         hdrs = {k.lower(): v for k, v in resp.headers.items()}
-        return resp.status, int((time.time() - t0) * 1000), hdrs, body
+        return resp.status, int((time.time() - t0) * 1000), hdrs, raw_bytes
+
+
+def extract_attr_value(tag_html: str, attr_name: str) -> str:
+    """Extract an HTML attribute value using paired quotes so apostrophes inside double quotes stay intact."""
+    m = re.search(rf'{attr_name}\s*=\s*(["\'])(.*?)\1', tag_html, re.I | re.S)
+    return html.unescape(m.group(2)).strip() if m else ""
+
+
+def extract_meta_content(body: str, key: str, value: str) -> str:
+    for m in re.finditer(r"<meta\b[^>]*>", body, re.I | re.S):
+        tag = m.group(0)
+        if extract_attr_value(tag, key).lower() == value.lower():
+            c = extract_attr_value(tag, "content")
+            if c:
+                return c
+    return ""
+
+
+def extract_link_href(body: str, rel_value: str) -> str:
+    for m in re.finditer(r"<link\b[^>]*>", body, re.I | re.S):
+        tag = m.group(0)
+        if extract_attr_value(tag, "rel").lower() == rel_value.lower():
+            h = extract_attr_value(tag, "href")
+            if h:
+                return h
+    return ""
 
 
 def extract_locs(sitemap_xml: str) -> list[str]:
@@ -96,31 +123,18 @@ def classify_topic(url: str) -> str:
 
 
 def inspect_article(url: str) -> dict[str, Any]:
-    st, ms, hdrs, body = fetch(url, timeout=15)
+    st, ms, hdrs, raw_bytes = fetch(url, timeout=15)
+    body = raw_bytes.decode("utf-8", "ignore")
     ti_m = re.search(r"<title>(.*?)</title>", body, re.S | re.I)
     title = html.unescape(re.sub(r"\s+", " ", ti_m.group(1))).strip() if ti_m else ""
     title = re.sub(r"\s*[|\-—]\s*Thomas Prommer.*$", "", title).strip()
 
-    desc_m = re.search(
-        r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']*)["\']', body, re.I
-    ) or re.search(
-        r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+name=["\']description["\']', body, re.I
-    )
-    desc = html.unescape(desc_m.group(1)).strip() if desc_m else ""
+    desc = extract_meta_content(body, "name", "description")
+    og_img = extract_meta_content(body, "property", "og:image")
+    canon = extract_link_href(body, "canonical")
 
-    og_m = re.search(
-        r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']*)["\']', body, re.I
-    )
-    og_img = og_m.group(1).strip() if og_m else ""
-
-    canon_m = re.search(
-        r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']*)["\']', body, re.I
-    )
-    canon = canon_m.group(1).strip() if canon_m else ""
-
-    pub_m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', body) or re.search(
-        r'property=["\']article:published_time["\'][^>]+content=["\']([^"\']+)["\']', body, re.I
-    )
+    pub_m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', body)
+    pub_val = pub_m.group(1) if pub_m else extract_meta_content(body, "property", "article:published_time") or None
     mod_m = re.search(r'"dateModified"\s*:\s*"([^"]+)"', body)
 
     h1_m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S | re.I)
@@ -139,13 +153,13 @@ def inspect_article(url: str) -> dict[str, Any]:
         "url": url,
         "status": st,
         "ms": ms,
-        "bytes": len(body),
+        "bytes": len(raw_bytes),
         "cf_cache": hdrs.get("cf-cache-status", ""),
         "title": title or h1 or slug_to_title(url),
         "description": desc,
         "og_image": og_img,
         "canonical": canon,
-        "date_published": pub_m.group(1) if pub_m else None,
+        "date_published": pub_val,
         "date_modified": mod_m.group(1) if mod_m else None,
         "word_count": len(main_txt.split()),
         "json_ld_blocks": len(re.findall(r"application/ld\+json", body, re.I)),
@@ -239,24 +253,41 @@ def build_atom(entries: list[dict[str, Any]], built_at: datetime | None = None) 
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(feed, encoding="unicode") + "\n"
 
 
+def _entity_key(item: Any) -> str | None:
+    if not isinstance(item, dict):
+        return None
+    if item.get("@id"):
+        return f"id:{item['@id']}"
+    if item.get("name"):
+        return f"name:{item.get('@type', '')}:{str(item['name']).strip().lower()}"
+    return None
+
+
 def _merge_values(existing: Any, incoming: Any) -> Any:
-    """Losslessly merge two JSON-LD property values without losing unique fields or creating dupes."""
+    """Merge two JSON-LD values; dedupe list dicts by @id or (@type, name) and keep existing scalar on conflict."""
     if existing == incoming:
         return existing
     if isinstance(existing, list) and isinstance(incoming, list):
         out = list(existing)
-        seen = {json.dumps(x, sort_keys=True, ensure_ascii=False) for x in out}
+        seen_exact = {json.dumps(x, sort_keys=True, ensure_ascii=False) for x in out}
+        index_by_key = {k: idx for idx, x in enumerate(out) if (k := _entity_key(x)) is not None}
         for item in incoming:
+            ek = _entity_key(item)
+            if ek is not None and ek in index_by_key:
+                idx = index_by_key[ek]
+                out[idx] = _merge_values(out[idx], item)
+                continue
             key = json.dumps(item, sort_keys=True, ensure_ascii=False)
-            if key not in seen:
+            if key not in seen_exact:
+                if ek is not None:
+                    index_by_key[ek] = len(out)
                 out.append(item)
-                seen.add(key)
+                seen_exact.add(key)
         return out
     if isinstance(existing, list):
         return _merge_values(existing, [incoming])
     if isinstance(incoming, list):
         return _merge_values([existing], incoming)
-    # Prefer dict with more keys when comparing two objects; otherwise keep list of distinct values
     if isinstance(existing, dict) and isinstance(incoming, dict):
         merged = dict(existing)
         for k, v in incoming.items():
@@ -306,9 +337,9 @@ def build_proposed_llms_txt(
 > Technology executive (CTO/CIO) and AI strategy consultant writing first-hand on AI-native operations, agentic engineering, and hybrid endurance training (marathon, Ironman, HYROX).
 
 ## Feeds & Discovery
-- [RSS 2.0 Feed]({SITE}/rss.xml): Tech & AI essays and press updates.
+- [RSS 2.0 Feed]({SITE}/rss.xml): Tech & AI essays and press updates (generated as `feed.xml`; serve at `/rss.xml`).
 - [Atom 1.0 Feed]({SITE}/atom.xml): Tech & AI essays and press updates.
-- [Sitemap]({SITE}/sitemap.xml): {sitemap_total} indexed URLs currently in sitemap-0.xml.
+- [Sitemap]({SITE}/sitemap-0.xml): {sitemap_total} indexed URLs currently in sitemap-0.xml.
 
 ## Start here
 - [Home]({SITE}/): Overview of both pillars.
@@ -316,7 +347,8 @@ def build_proposed_llms_txt(
 - [Fractional CIO]({SITE}/en/tech/services/fractional-cio/): Active advisory & IT strategy page (replaces dead /en/services/advisory/ HTTP 410).
 - [CTAIO Services]({SITE}/en/tech/services/chief-technology-ai-officer/): Active Chief Technology & AI Officer page.
 - [Ask Tom]({SITE}/en/ask-tom/): Direct questions.
-- [Press & Speaking]({SITE}/en/press/speaking/): Panels, conferences, and media kit.
+- [Press]({SITE}/en/press/): Press coverage, media kit, and mentions.
+- [Speaking]({SITE}/en/press/speaking/): Panels, conferences, and speaking inquiries.
 
 ## Technology leadership ({tech_count} indexed URLs under /en/tech/)
 {top_lines}
@@ -342,15 +374,18 @@ def main() -> None:
         snap = json.loads(FIXTURE_PATH.read_text(encoding="utf-8"))
         llms_text = snap.get("llms_txt", "")
     else:
-        hst, hms, hhdrs, home_html = fetch(f"{SITE}/")
+        hst, hms, hhdrs, home_bytes = fetch(f"{SITE}/")
+        home_html = home_bytes.decode("utf-8", "ignore")
         ld_raw_strs = re.findall(
             r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
             home_html,
             re.S | re.I,
         )
         ld_parsed = [json.loads(b.strip()) for b in ld_raw_strs if b.strip().startswith("{")]
-        _, _, _, sm_xml = fetch(SITEMAP_URL)
-        _, _, _, llms_text = fetch(LLMS_URL)
+        _, _, _, sm_bytes = fetch(SITEMAP_URL)
+        _, _, _, llms_bytes = fetch(LLMS_URL)
+        sm_xml = sm_bytes.decode("utf-8", "ignore")
+        llms_text = llms_bytes.decode("utf-8", "ignore")
         locs = extract_locs(sm_xml)
         tech_urls = filter_tech_pages(locs)
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
@@ -360,12 +395,33 @@ def main() -> None:
             parts = u.replace(f"{SITE}/", "").strip("/").split("/")
             key = "/".join(parts[:2]) if len(parts) >= 2 else parts[0]
             sections[key] = sections.get(key, 0) + 1
+        link_checks = []
+        for u, method in [
+            (f"{SITE}/rss.xml", "HEAD"),
+            (f"{SITE}/feed.xml", "HEAD"),
+            (f"{SITE}/atom.xml", "HEAD"),
+            (f"{SITE}/en/services/advisory/", "GET"),
+            (f"{SITE}/en/newsletter/", "HEAD"),
+            (f"{SITE}/en/press/", "HEAD"),
+            (f"{SITE}/en/press/speaking/", "GET"),
+            (f"{SITE}/en/sitemap/", "HEAD"),
+            (f"{SITE}/sitemap-0.xml", "HEAD"),
+            (f"{SITE}/book-onboarding/", "HEAD"),
+        ]:
+            try:
+                req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}, method=method)
+                with urllib.request.urlopen(req, timeout=10) as r:
+                    link_checks.append({"url": u, "status": r.status, "method": method})
+            except urllib.error.HTTPError as e:
+                link_checks.append({"url": u, "status": e.code, "method": method})
+            except Exception as e:
+                link_checks.append({"url": u, "status": 0, "method": method, "error": str(e)[:60]})
         snap = {
             "captured_at_utc": datetime.now(timezone.utc).isoformat(),
             "home": {
                 "status": hst,
                 "ms": hms,
-                "bytes": len(home_html),
+                "bytes": len(home_bytes),
                 "cf_cache_status": hhdrs.get("cf-cache-status", ""),
                 "cache_control": hhdrs.get("cache-control", ""),
                 "json_ld_count": len(ld_parsed),
@@ -374,6 +430,7 @@ def main() -> None:
             "sitemap_total": len(locs),
             "sitemap_sections": sections,
             "llms_txt": llms_text,
+            "link_checks": link_checks,
             "articles": articles,
         }
 
@@ -396,7 +453,7 @@ def main() -> None:
     ) + (1 if (snap["home"].get("cf_cache_status") or "").upper() == "DYNAMIC" else 0)
     total_checked = len(snap["articles"]) + 1
     latencies = sorted(a["ms"] for a in snap["articles"] if a.get("ms"))
-    median_ms = latencies[len(latencies) // 2] if latencies else 0
+    median_ms = round(statistics.median(latencies)) if latencies else 0
     slowest = max(snap["articles"], key=lambda a: a.get("ms") or 0)
 
     (ROOT / "feed.xml").write_text(rss_xml, encoding="utf-8")

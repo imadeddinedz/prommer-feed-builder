@@ -152,18 +152,6 @@
       "alumniOf": [
         {
           "@type": "CollegeOrUniversity",
-          "name": "Karlsruhe Institute of Technology"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Carnegie Mellon University"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "MIT Sloan"
-        },
-        {
-          "@type": "CollegeOrUniversity",
           "name": "Karlsruhe Institute of Technology",
           "sameAs": "https://www.kit.edu"
         },
@@ -171,6 +159,10 @@
           "@type": "CollegeOrUniversity",
           "name": "Carnegie Mellon University",
           "sameAs": "https://www.cmu.edu"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "MIT Sloan"
         },
         {
           "@type": "CollegeOrUniversity",

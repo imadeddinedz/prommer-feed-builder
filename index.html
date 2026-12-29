@@ -82,6 +82,7 @@
       <button data-tab="xml">RSS 2.0 &amp; Atom 1.0</button>
       <button data-tab="schema">JSON-LD @graph Fix</button>
       <button data-tab="llms">llms.txt Drift Fix</button>
+      <button data-tab="press">Press &amp; Booker Kit</button>
     </nav>
 
     <section id="tab-feed" class="panel active">
@@ -104,9 +105,9 @@
           <button class="btn" id="copyRule">Copy Cache Rule</button>
         </div>
         <pre id="cfRule">Cloudflare Cache Rule (prommer.net):
-  If:   http.request.uri.path starts_with "/en/" OR "/" (and not starts_with "/book-onboarding/")
-  Then: Cache eligibility = Eligible for cache
-        Edge TTL          = Respect origin Cache-Control headers (s-maxage=604800)</pre>
+  Expression: (http.request.uri.path eq "/" or starts_with(http.request.uri.path, "/en/"))
+  Action:     Cache eligibility = Eligible for cache
+              Edge TTL          = Respect origin Cache-Control headers (s-maxage=604800)</pre>
       </div>
       <div class="card" style="overflow-x:auto">
         <table>
@@ -166,6 +167,19 @@
       </div>
     </section>
 
+    <section id="tab-press" class="panel">
+      <div class="card">
+        <div class="row">
+          <div>
+            <strong>Press &amp; Podcast Booker Quick-Scan Kit</strong>
+            <div style="font-size:13px;color:var(--mut)">Built strictly from verified <code>prommer.net</code> JSON-LD + live <code>/en/tech/</code> essays so hosts and editors can vet &amp; book in 30 seconds.</div>
+          </div>
+          <button class="btn" id="copyPitch">Copy Booker Sheet</button>
+        </div>
+        <div id="pressKitBody">Loading...</div>
+      </div>
+    </section>
+
     <footer>
       <span>Built by Imad Eddine Kouadri &middot; <a href="https://github.com/imadeddinedz/prommer-feed-builder">github.com/imadeddinedz/prommer-feed-builder</a></span>
       <span>Snapshot UTC: <span id="snapTs">-</span></span>
@@ -174,12 +188,23 @@
 
   <script>
     const esc = s => String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    const safeHref = u => {
+      try {
+        const parsed = new URL(u, window.location.href);
+        return (parsed.protocol === "https:" || parsed.protocol === "http:") ? esc(parsed.href) : "#";
+      } catch { return "#"; }
+    };
     const copyBtn = (id, getText) => {
       const btn = document.getElementById(id);
+      if (!btn) return;
       const orig = btn.textContent;
       btn.onclick = async () => {
-        await navigator.clipboard.writeText(getText());
-        btn.textContent = "Copied";
+        try {
+          await navigator.clipboard.writeText(getText());
+          btn.textContent = "Copied";
+        } catch {
+          btn.textContent = "Copy blocked";
+        }
         setTimeout(() => btn.textContent = orig, 1400);
       };
     };
@@ -193,14 +218,22 @@
       };
     });
 
+    async function fetchChecked(url, asJson = false) {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error(`HTTP ${r.status} loading ${url}`);
+      return asJson ? r.json() : r.text();
+    }
+
     async function init() {
-      const [audit, rss, atom, schema, llms] = await Promise.all([
-        fetch("./audit.json").then(r => r.json()),
-        fetch("./feed.xml").then(r => r.text()),
-        fetch("./atom.xml").then(r => r.text()),
-        fetch("./schema-graph.json").then(r => r.text()),
-        fetch("./llms-proposed.txt").then(r => r.text()),
-      ]);
+      try {
+        const [audit, rss, atom, schemaTxt, llms] = await Promise.all([
+          fetchChecked("./audit.json", true),
+          fetchChecked("./feed.xml"),
+          fetchChecked("./atom.xml"),
+          fetchChecked("./schema-graph.json"),
+          fetchChecked("./llms-proposed.txt"),
+        ]);
+        const schemaObj = JSON.parse(schemaTxt);
 
       document.getElementById("snapTs").textContent = audit.generated_at_utc.slice(0, 19).replace("T", " ");
       const dupeCount = audit.home.duplicate_entity_ids[0]?.occurrences || 0;
@@ -209,7 +242,7 @@
         { k: "Slowest /en/tech/ Page", v: `${(audit.cache_summary.slowest_article_ms/1000).toFixed(2)}s`, cls: "c-bad", s: audit.cache_summary.slowest_article_url.replace("https://prommer.net", "") },
         { k: "Duplicate Person @id", v: `${dupeCount}x`, cls: "c-warn", s: `${audit.home.json_ld_blocks_before} blocks \u2192 ${audit.home.json_ld_nodes_after} @graph nodes` },
         { k: "llms.txt vs Sitemap", v: `~${audit.llms_txt_claims.claimed_tech_pages} vs ${audit.en_tech_indexed}`, cls: "c-warn", s: "Training: ~" + audit.llms_txt_claims.claimed_training_pages + " vs " + audit.en_training_indexed },
-        { k: "Live RSS / Atom Feeds", v: "0 (404)", cls: "c-ok", s: `${audit.feed_entries_count} real items generated` },
+        { k: "Live RSS / Atom Feeds", v: "0 (404)", cls: "c-bad", s: `${audit.feed_entries_count} real items generated` },
       ];
       document.getElementById("stats").innerHTML = stats.map(s =>
         `<div class="stat"><div class="k">${esc(s.k)}</div><div class="v ${s.cls}">${esc(s.v)}</div><div class="s">${esc(s.s)}</div></div>`
@@ -226,7 +259,7 @@
         );
         document.getElementById("feedList").innerHTML = rows.length ? rows.map(e => `
           <div class="article">
-            <h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>
+            <h3><a href="${safeHref(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>
             <p>${esc(e.description)}</p>
             <div class="meta">
               <span class="badge b-acc">${esc(e.topic)}</span>
@@ -256,11 +289,12 @@
         const pct = Math.max(4, Math.round(100 * a.ms / maxMs));
         const cls = a.ms >= 2500 ? "" : a.ms >= 1400 ? "mid" : "fast";
         const path = a.url.replace("https://prommer.net", "");
+        const cfCls = a.cf_cache === "HIT" ? "b-ok" : a.cf_cache === "DYNAMIC" ? "b-bad" : "b-warn";
         return `<tr>
-          <td><a href="${esc(a.url)}" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:none;font-weight:600">${esc(path)}</a><div style="font-size:12px;color:var(--mut)">${esc(a.title)}</div></td>
+          <td><a href="${safeHref(a.url)}" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:none;font-weight:600">${esc(path)}</a><div style="font-size:12px;color:var(--mut)">${esc(a.title)}</div></td>
           <td style="white-space:nowrap"><span class="bar-bg"><span class="bar-fill ${cls}" style="width:${pct}%"></span></span><span style="font-family:var(--mono)">${a.ms}</span></td>
           <td style="font-family:var(--mono)">${Math.round(a.bytes/1024)} KB</td>
-          <td><span class="badge ${a.cf_cache==="DYNAMIC"?"b-bad":"b-ok"}">${esc(a.cf_cache || "?")}</span></td>
+          <td><span class="badge ${cfCls}">${esc(a.cf_cache || "?")}</span></td>
           <td style="font-family:var(--mono)">${a.json_ld_blocks}</td>
           <td style="font-family:var(--mono)">${esc(a.word_count)}</td>
         </tr>`;
@@ -269,7 +303,7 @@
       // XML, Schema, llms
       document.getElementById("rssPre").textContent = rss;
       document.getElementById("atomPre").textContent = atom;
-      document.getElementById("schemaPre").textContent = schema;
+      document.getElementById("schemaPre").textContent = schemaTxt;
       document.getElementById("schemaNote").textContent =
         `Merged ${audit.home.json_ld_blocks_before} separate <script type="application/ld+json"> blocks into ${audit.home.json_ld_nodes_after} @graph nodes, collapsing ${dupeCount} duplicate definitions of #thomas-prommer.`;
       document.getElementById("llmsPre").textContent = llms;
@@ -281,17 +315,45 @@
       if (audit.link_checks && audit.link_checks.length) {
         document.getElementById("linkChecksBox").innerHTML = `
           <div style="font-size:13px;font-weight:600;margin-bottom:6px">Live HTTP checks on URLs linked in <code>/llms.txt</code> &amp; standard feed paths (${badLinks.length} broken):</div>
-          <div style="overflow-x:auto"><table><thead><tr><th>Status</th><th>URL</th></tr></thead><tbody>
-          ${audit.link_checks.map(l => `<tr><td><span class="badge ${l.status >= 400 ? "b-bad" : "b-ok"}">HTTP ${esc(l.status)}</span></td><td><code>${esc(l.url)}</code></td></tr>`).join("")}
+          <div style="overflow-x:auto"><table><thead><tr><th>Method</th><th>Status</th><th>URL</th></tr></thead><tbody>
+          ${audit.link_checks.map(l => `<tr><td style="font-family:var(--mono)">${esc(l.method || "HEAD")}</td><td><span class="badge ${l.status >= 400 ? "b-bad" : "b-ok"}">HTTP ${esc(l.status)}</span></td><td><code>${esc(l.url)}</code></td></tr>`).join("")}
           </tbody></table></div>`;
       }
+
+      const person = (schemaObj["@graph"] || []).find(n => n["@id"] === "https://prommer.net/#thomas-prommer") || {};
+      const awards = (person.award || []).map(a => typeof a === "string" ? a : (a.name || "")).filter(Boolean);
+      const langs = (person.knowsLanguage || []).map(l => typeof l === "string" ? l : (l.name || "")).filter(Boolean);
+      const topEssays = audit.entries.filter(e => e.topic !== "Press").slice(0, 5);
+      const pitchText = [
+        `GUEST BRIEF: ${person.name || "Thomas Prommer"}`,
+        `Role: ${(person.jobTitle || []).slice(0, 3).join(" | ")}`,
+        `Languages: ${langs.join(", ") || "English"}`,
+        `Awards: ${awards.join(" | ")}`,
+        `Speaking: https://prommer.net/en/press/speaking/`,
+        ``,
+        `Top 5 Podcast / Interview Angles (real essays):`,
+        ...topEssays.map((e, i) => `${i + 1}. ${e.title} (${(e.date_published || "").slice(0, 10)}) - ${e.url}`),
+      ].join("\n");
+
+      document.getElementById("pressKitBody").innerHTML = `
+        <div class="drift" style="margin-top:10px">
+          <div class="drift-box"><div class="badge b-acc">Bio (from JSON-LD)</div><p style="font-size:13px;margin:8px 0 0">${esc(person.description || "")}</p></div>
+          <div class="drift-box"><div class="badge b-ok">Verified Recognition</div><ul style="font-size:13px;margin:8px 0 0;padding-left:18px">${awards.map(a => `<li>${esc(a)}</li>`).join("")}</ul><div style="font-size:12px;color:var(--mut);margin-top:8px">Languages: ${esc(langs.join(", "))}</div></div>
+        </div>
+        <div style="font-size:13px;font-weight:600;margin:10px 0 6px">5 Ready-to-Pitch Podcast Topics (latest real essays):</div>
+        <ul style="font-size:13px;margin:0 0 12px;padding-left:18px">${topEssays.map(e => `<li style="margin:4px 0"><a href="${safeHref(e.url)}" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:none;font-weight:600">${esc(e.title)}</a> <span style="color:var(--mut)">(${esc((e.date_published || "").slice(0, 10))})</span></li>`).join("")}</ul>
+        <pre>${esc(pitchText)}</pre>`;
 
       copyBtn("copyRule", () => document.getElementById("cfRule").textContent);
       copyBtn("copyHead", () => document.getElementById("headTags").textContent);
       copyBtn("copyRss", () => rss);
       copyBtn("copyAtom", () => atom);
-      copyBtn("copySchema", () => schema);
+      copyBtn("copySchema", () => schemaTxt);
       copyBtn("copyLlms", () => llms);
+      copyBtn("copyPitch", () => pitchText);
+      } catch (err) {
+        document.getElementById("feedList").innerHTML = `<p style="color:var(--bad)">Failed to load audit data: ${esc(err.message)}</p>`;
+      }
     }
     init();
   </script>

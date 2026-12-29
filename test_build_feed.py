@@ -7,6 +7,7 @@ from build_feed import (
     build_rss,
     classify_topic,
     consolidate_jsonld,
+    extract_meta_content,
     filter_tech_pages,
     parse_iso_date,
     parse_llms_claims,
@@ -134,6 +135,43 @@ class TestBuildFeed(unittest.TestCase):
         self.assertEqual(classify_topic("https://prommer.net/en/tech/deepfake-ceo-fraud/"), "Security")
         self.assertEqual(classify_topic("https://prommer.net/en/tech/press/global-cio-100/"), "Press")
         self.assertEqual(classify_topic("https://prommer.net/en/tech/services/fractional-cio/"), "Services")
+
+    def test_extract_meta_content_preserves_apostrophes(self):
+        html_doc = (
+            '<meta name="description" content="A cloned voice cost Intesa Sanpaolo\'s private bank '
+            '€95 million and changed the founder\'s rulebook.">'
+        )
+        self.assertEqual(
+            extract_meta_content(html_doc, "name", "description"),
+            "A cloned voice cost Intesa Sanpaolo's private bank €95 million and changed the founder's rulebook.",
+        )
+
+    def test_consolidate_jsonld_dedupes_list_dicts_by_name(self):
+        blocks = [
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Carnegie Mellon University"}],
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "@id": "https://prommer.net/#thomas-prommer",
+                "alumniOf": [
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "Carnegie Mellon University",
+                        "sameAs": "https://www.cmu.edu",
+                    }
+                ],
+            },
+        ]
+        graph_doc, dupes = consolidate_jsonld(blocks)
+        alumni = graph_doc["@graph"][0]["alumniOf"]
+        self.assertEqual(len(alumni), 1)
+        self.assertEqual(alumni[0]["sameAs"], "https://www.cmu.edu")
+        self.assertEqual(dupes[0]["occurrences"], 2)
 
     def test_proposed_llms_txt_uses_live_counts(self):
         out = build_proposed_llms_txt(169, 23, 57, select_feed_entries(self.sample_articles))
