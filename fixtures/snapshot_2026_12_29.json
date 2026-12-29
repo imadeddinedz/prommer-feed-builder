@@ -2426,15 +2426,18 @@
   "link_checks": [
     {
       "url": "https://prommer.net/rss.xml",
-      "status": 404
+      "status": 404,
+      "method": "HEAD"
     },
     {
       "url": "https://prommer.net/feed.xml",
-      "status": 404
+      "status": 404,
+      "method": "HEAD"
     },
     {
       "url": "https://prommer.net/atom.xml",
-      "status": 404
+      "status": 404,
+      "method": "HEAD"
     },
     {
       "url": "https://prommer.net/en/services/advisory/",
@@ -2443,19 +2446,23 @@
     },
     {
       "url": "https://prommer.net/en/newsletter/",
-      "status": 200
+      "status": 200,
+      "method": "HEAD"
     },
     {
       "url": "https://prommer.net/en/press/",
-      "status": 200
+      "status": 200,
+      "method": "HEAD"
     },
     {
       "url": "https://prommer.net/en/sitemap/",
-      "status": 200
+      "status": 200,
+      "method": "HEAD"
     },
     {
       "url": "https://prommer.net/book-onboarding/",
-      "status": 200
+      "status": 200,
+      "method": "HEAD"
     },
     {
       "url": "https://prommer.net/en/press/speaking/",
