@@ -1,0 +1,93 @@
+{
+  "generated_at_utc": "2026-12-29T00:47:23.553283+00:00",
+  "source_sitemap": "https://prommer.net/sitemap-0.xml",
+  "total_sitemap_urls": 169,
+  "indexed_tech_articles": 20,
+  "indexed_training_urls": 57,
+  "llms_txt_claims": {
+    "claimed_tech_pages": 159,
+    "claimed_training_pages": 489
+  },
+  "tech_articles": [
+    {
+      "title": "AI Agents Non Human Identity",
+      "url": "https://prommer.net/en/tech/ai-agents-non-human-identity/"
+    },
+    {
+      "title": "AI Bubble Or Buildout",
+      "url": "https://prommer.net/en/tech/ai-bubble-or-buildout/"
+    },
+    {
+      "title": "AI Compute Rent Vs Run",
+      "url": "https://prommer.net/en/tech/ai-compute-rent-vs-run/"
+    },
+    {
+      "title": "AI Consulting",
+      "url": "https://prommer.net/en/tech/ai-consulting/"
+    },
+    {
+      "title": "Enterprise AI Strategy",
+      "url": "https://prommer.net/en/tech/ai-consulting/enterprise-ai-strategy/"
+    },
+    {
+      "title": "Deepfake CEO Fraud",
+      "url": "https://prommer.net/en/tech/deepfake-ceo-fraud/"
+    },
+    {
+      "title": "Founder Ads Personal Brand",
+      "url": "https://prommer.net/en/tech/founder-ads-personal-brand/"
+    },
+    {
+      "title": "AI Officer",
+      "url": "https://prommer.net/en/tech/fractional/ai-officer/"
+    },
+    {
+      "title": "Future Of Software Engineering",
+      "url": "https://prommer.net/en/tech/future-of-software-engineering/"
+    },
+    {
+      "title": "AI Strategy",
+      "url": "https://prommer.net/en/tech/guides/ai-strategy/"
+    },
+    {
+      "title": "Context Engineering",
+      "url": "https://prommer.net/en/tech/guides/context-engineering/"
+    },
+    {
+      "title": "Vibe Coding Enterprise",
+      "url": "https://prommer.net/en/tech/guides/vibe-coding-enterprise/"
+    },
+    {
+      "title": "Messaging Platform Openness AI Agents",
+      "url": "https://prommer.net/en/tech/messaging-platform-openness-ai-agents/"
+    },
+    {
+      "title": "Predictability Is A Lagging Indicator",
+      "url": "https://prommer.net/en/tech/predictability-is-a-lagging-indicator/"
+    },
+    {
+      "title": "Global CIO 100",
+      "url": "https://prommer.net/en/tech/press/global-cio-100/"
+    },
+    {
+      "title": "Thomas Prommer Awarded CTO Craft 100 2026",
+      "url": "https://prommer.net/en/tech/press/thomas-prommer-awarded-cto-craft-100-2026/"
+    },
+    {
+      "title": "Recursive Self Improvement Vs Reinforcement Learning",
+      "url": "https://prommer.net/en/tech/recursive-self-improvement-vs-reinforcement-learning/"
+    },
+    {
+      "title": "Chief Technology AI Officer",
+      "url": "https://prommer.net/en/tech/services/chief-technology-ai-officer/"
+    },
+    {
+      "title": "Marketing Technology",
+      "url": "https://prommer.net/en/tech/services/expert-consultation/marketing-technology/"
+    },
+    {
+      "title": "Fractional CIO",
+      "url": "https://prommer.net/en/tech/services/fractional-cio/"
+    }
+  ]
+}

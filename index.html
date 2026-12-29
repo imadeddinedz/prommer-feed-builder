@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>prommer.net - RSS 2.0 Feed & llms.txt Drift Check</title>
+  <style>
+    :root { --bg:#0d1016; --card:#161b25; --line:#273041; --txt:#e8edf6; --mut:#97a3b8; --acc:#7aa2ff; --warn:#f59e0b; --ok:#22c55e; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.55 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); padding:20px; }
+    .wrap { max-width:920px; margin:0 auto; }
+    h1 { font-size:21px; margin:0 0 6px; }
+    h2 { font-size:15px; margin:0 0 10px; color:var(--txt); }
+    .sub { color:var(--mut); margin:0 0 18px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-bottom:14px; }
+    .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+    .stat .k { color:var(--mut); font-size:12px; }
+    .stat .v { font-size:22px; font-weight:700; margin-top:2px; }
+    .warn { color:var(--warn); }
+    .ok { color:var(--ok); }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin-bottom:14px; }
+    pre { background:#090c11; border:1px solid var(--line); border-radius:8px; padding:10px; overflow:auto; max-height:260px; font:12px/1.45 ui-monospace,monospace; margin:0; }
+    button { background:var(--acc); color:#0b0e14; border:0; border-radius:7px; padding:7px 12px; font-weight:600; cursor:pointer; font-size:12px; }
+    .row { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px; flex-wrap:wrap; }
+    ul { margin:0; padding-left:18px; }
+    li { margin:4px 0; }
+    a { color:var(--acc); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>prommer.net RSS 2.0 Feed &amp; Drift Check</h1>
+    <p class="sub">Generated from live <code>https://prommer.net/sitemap-0.xml</code> and checked against <code>/llms.txt</code> (2026-12-29). No fake data, no external dependencies.</p>
+
+    <div class="grid" id="stats"></div>
+
+    <div class="card">
+      <div class="row">
+        <h2>Drop-in &lt;head&gt; tag</h2>
+        <button id="copyTag">Copy tag</button>
+      </div>
+      <pre id="headTag">&lt;link rel="alternate" type="application/rss+xml" title="Thomas Prommer - Tech &amp; AI" href="https://prommer.net/rss.xml" /&gt;</pre>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <h2>Tech &amp; AI Articles Found in sitemap-0.xml</h2>
+        <a href="./feed.xml" target="_blank" rel="noopener">Open raw feed.xml &rarr;</a>
+      </div>
+      <ul id="articles"><li>Loading audit.json...</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <h2>Generated RSS 2.0 XML</h2>
+        <button id="copyXml">Copy feed.xml</button>
+      </div>
+      <pre id="xmlBox">Loading feed.xml...</pre>
+    </div>
+  </div>
+  <script>
+    async function load() {
+      const [auditRes, xmlRes] = await Promise.all([fetch("./audit.json"), fetch("./feed.xml")]);
+      const audit = await auditRes.json();
+      const xml = await xmlRes.text();
+
+      const stats = [
+        { k: "Total sitemap-0.xml URLs", v: audit.total_sitemap_urls, c: "" },
+        { k: "Tech articles (sitemap vs llms.txt)", v: `${audit.indexed_tech_articles} vs ~${audit.llms_txt_claims.claimed_tech_pages}`, c: "warn" },
+        { k: "Training URLs (sitemap vs llms.txt)", v: `${audit.indexed_training_urls} vs ~${audit.llms_txt_claims.claimed_training_pages}`, c: "warn" },
+        { k: "Live /rss.xml, /feed.xml, /atom.xml", v: "HTTP 404", c: "warn" }
+      ];
+      document.getElementById("stats").innerHTML = stats.map(s =>
+        `<div class="stat"><div class="k">${s.k}</div><div class="v ${s.c}">${s.v}</div></div>`
+      ).join("");
+
+      document.getElementById("articles").innerHTML = audit.tech_articles.map(a =>
+        `<li><a href="${a.url}" target="_blank" rel="noopener">${a.title}</a></li>`
+      ).join("");
+
+      document.getElementById("xmlBox").textContent = xml;
+      document.getElementById("copyXml").onclick = () => navigator.clipboard.writeText(xml);
+      document.getElementById("copyTag").onclick = () => navigator.clipboard.writeText(document.getElementById("headTag").textContent);
+    }
+    load();
+  </script>
+</body>
+</html>
